@@ -1,395 +1,345 @@
 {
-  "testTitle": "Admission Preparation - English - 005",
+  "testTitle": "Admission Preparation - GENERAL KNOWLEDGE - 006",
   "questions": [
     {
-      "question": "Choose the correct form of the verb: Look! The children ___ (play) in the rain.",
-      "options": ["played", "are playing", "have played", "play"],
+      "question": "বাংলাদেশের কোন জেলাকে ‘দ্বীপের রানি’ বলা হয়?",
+      "options": ["বরগুনা", "ভোলা", "পটুয়াখালী", "চট্টগ্রাম"],
       "correct": 1
     },
     {
-      "question": "Choose the correct English translation of: “রহিমকে আমি গত দুই বছর ধরে চিনি।”",
+      "question": "বাংলাদেশের স্বাধীনতা ঘোষণা বার্তা কিসের মাধ্যমে প্রথম প্রচারিত হয়েছিল?",
+      "options": ["রেডিও", "টেলিফোন", "ওয়্যারলেস (উপাচার)", "টেলিভিশন"],
+      "correct": 2
+    },
+    {
+      "question": "সেন্ট মার্টিন দ্বীপের আয়তন কত প্রায়?",
       "options": [
-        "I knew Rahim since the last two years.",
-        "I am knowing Rahim for two years.",
-        "I have been knowing Rahim since two years.",
-        "I have known Rahim for the last two years."
+        "৮ বর্গকিলোমিটার",
+        "২৫ বর্গকিলোমিটার",
+        "২০ বর্গকিলোমিটার",
+        "১২ বর্গকিলোমিটার"
       ],
       "correct": 3
     },
     {
-      "question": "Choose the correct passive form of: 'They are repairing the bridge.'",
+      "question": "বাংলাদেশের প্রথম কৃত্রিম উপগ্রহের নাম কী?",
       "options": [
-        "The bridge is being repaired by them.",
-        "The bridge has been repaired by them.",
-        "The bridge was being repaired by them.",
-        "The bridge is repaired by them."
+        "বাংলাদেশ স্যাটেলাইট-১",
+        "বাংলা-১",
+        "বঙ্গবন্ধু-১",
+        "বঙ্গবন্ধু-১"
       ],
       "correct": 0
     },
     {
-      "question": "Choose the appropriate preposition: The child is afraid ___ dogs.",
-      "options": ["from", "with", "of", "by"],
+      "question": "বাংলাদেশের জাতীয় সংসদ ভবনের নির্মাণকাজ কত সালে শুরু হয়?",
+      "options": ["১৯৫৯ সালে", "১৯৮২ সালে", "১৯৬১ সালে", "১৯৭১ সালে"],
       "correct": 2
     },
     {
-      "question": "Choose the appropriate preposition: She is interested ___ classical music.",
-      "options": ["on", "in", "at", "for"],
+      "question": "বাংলাদেশের প্রধান সমুদ্রবন্দর কোনটি?",
+      "options": [" মোংলা", "পায়রা", "চট্টগ্রাম", "কক্সবাজার"],
+      "correct": 2
+    },
+    {
+      "question": "বাংলাদেশের প্রথম গভীর সমুদ্রবন্দর কোনটি??",
+      "options": ["চট্টগ্রাম", "মাতারবাড়ী", "পায়রা", "মোংলা"],
       "correct": 1
     },
     {
-      "question": "Choose the correct word: She completed the task ___.",
-      "options": ["efficiently", "efficient", "efficiency", "more efficient"],
-      "correct": 0
-    },
-    {
-      "question": "What is the sentence type of 'Having finished her homework, Mina went to bed.'?",
-      "options": ["Simple", "Complex", "Compound", "Compound-complex"],
-      "correct": 0
-    },
-    {
-      "question": "Choose the correct English translation of: “সে এত ক্লান্ত ছিল যে হাঁটতে পারছিল না।”",
-      "options": [
-        "He was so tired that he could not walk.",
-        "He was too tired that he cannot walk.",
-        "He is so tired that he could not walked.",
-        "He was very tired so that he did not walking."
-      ],
-      "correct": 0
-    },
-    {
-      "question": "In the sentence 'She spoke softly to the child,' what part of speech is 'softly'?",
-      "options": ["Adjective", "Noun", "Adverb", "Preposition"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct Bangla translation of: 'Time and tide wait for none.'",
-      "options": [
-        "সময় ও স্রোত কারও জন্য অপেক্ষা করে না।",
-        "সময় এবং জোয়ার সবাইকে অপেক্ষা করায়।",
-        "সময় কখনো স্রোতের সঙ্গে চলে না।",
-        "জোয়ার-ভাটা সময়ের জন্য অপেক্ষা করে।"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Identify the figure of speech in: 'Her voice was like music to my ears.'",
-      "options": ["Metaphor", "Simile", "Irony", "Personification"],
-      "correct": 1
-    },
-    {
-      "question": "Choose the correct form of the verb: She wishes she ___ (be) taller.",
-      "options": ["is", "will be", "has been", "were"],
+      "question": "বাঙালি জাতির মুক্তির সনদ হিসেবে পরিচিত কোনটি?",
+      "options": ["এগারো দফা", "চৌদ্দ দফা", "একুশ দফা", "ছয় দফা"],
       "correct": 3
     },
     {
-      "question": "Choose the correct imperative transformation of: 'You should never tell a lie.'",
+      "question": "বাংলাদেশের জাতীয় পতাকার বর্তমান রূপের নকশাকার কে?",
       "options": [
-        "Never tell a lie.",
-        "You are never telling a lie.",
-        "Do you never tell a lie.",
-        "Never you should tell a lie."
+        "কামরুল হাসান",
+        "শিব নারায়ণ দাস",
+        "হামিদুর রহমান",
+        "কাইয়ুম চৌধুরী"
       ],
       "correct": 0
     },
     {
-      "question": "Choose the correct interrogative transformation of: 'Nobody can deny that he is honest.'",
+      "question": "নোবেল শান্তি পুরস্কার প্রদান করা হয় কোথায়?",
+      "options": ["স্টকহোম", "সুরাবায়া", "ওসলো", "জেনেভা"],
+      "correct": 2
+    },
+    {
+      "question": "আন্তর্জাতিক মুদ্রা তহবিলের (IMF) সদর দপ্তর কোথায়?",
+      "options": ["নিউইয়র্ক", "ওয়াশিংটন ডিসি", "লন্ডন", "জেনেভা"],
+      "correct": 1
+    },
+    {
+      "question": "প্যারিস জলবায়ু চুক্তি গৃহীত হয় কত সালে?",
+      "options": ["২০১৩", "২০১৪", "২০১৫", "২০১৬"],
+      "correct": 2
+    },
+    {
+      "question": "প্রথম বিশ্বযুদ্ধ কবে শুরু হয়?",
+      "options": ["১৯১২", "১৯১৪", "১৯১৬", "১৯১৮"],
+      "correct": 1
+    },
+    {
+      "question": "প্রথম বিশ্বযুদ্ধের প্রত্যক্ষ কারণ কী ছিল?",
       "options": [
-        "Can nobody denies that he is honest?",
-        "Who can deny that he is not honest?",
-        "Does anybody can deny that he is honest?",
-        "Can anybody deny that he is honest?"
+        "ভার্সাই চুক্তি",
+        "সারায়েভোতে অস্ট্রিয়ার যুবরাজ হত্যাকাণ্ড",
+        "হিটলারের ক্ষমতায় আসা",
+        "পার্ল হারবার আক্রমণ"
       ],
       "correct": 3
     },
     {
-      "question": "Choose the correct interrogative transformation of: 'Everyone wants to succeed in life.'",
+      "question": "প্রথম বিশ্বযুদ্ধের সমাপ্তিতে কোন চুক্তি স্বাক্ষরিত হয়?",
       "options": [
-        "Does everyone wants to succeed in life?",
-        "Who does not want to succeed in life?",
-        "Who wants not to succeed in life?",
-        "Everyone wants to succeed in life, does he?"
+        "ভার্সাই চুক্তি",
+        "জেনেভা চুক্তি",
+        "প্যারিস চুক্তি",
+        "বার্লিন চুক্তি"
       ],
+      "correct": 0
+    },
+    {
+      "question": "ভার্সাই চুক্তি স্বাক্ষরিত হয় কোন সালে?",
+      "options": ["১৯১৮", "১৯১৯", "১৯২০", "১৯২১"],
       "correct": 1
     },
     {
-      "question": "In the sentence 'I believe that she is telling the truth,' what type of clause is 'that she is telling the truth'?",
+      "question": "প্রথম বিশ্বযুদ্ধের অবসান হয় কোন তারিখে?",
       "options": [
-        "An adjective clause",
-        "An adverb clause",
-        "A noun clause",
-        "An independent clause"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct assertive transformation of: 'Who does not want to be happy?'",
-      "options": [
-        "No one wants to be happy.",
-        "Does everyone want to be happy?",
-        "Everyone wants to be happy.",
-        "Everyone does not want to be happy."
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct word: The flowers smell ___.",
-      "options": ["sweetly", "sweetness", "sweet", "sweeten"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the synonym of 'reluctant'.",
-      "options": ["Unwilling", "Eager", "Confident", "Cheerful"],
-      "correct": 0
-    },
-    {
-      "question": "Choose the synonym of 'abundant'.",
-      "options": ["Scarce", "Limited", "Plentiful", "Insufficient"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the appropriate preposition: He apologized ___ being late.",
-      "options": ["for", "to", "with", "at"],
-      "correct": 0
-    },
-    {
-      "question": "Choose the correct version: 'Neither of the answers are correct.'",
-      "options": [
-        "Neither of the answers is correct.",
-        "Neither of the answers were correct.",
-        "Neither of the answers have been correct.",
-        "Neither of the answers are being correct."
+        "১১ নভেম্বর ১৯১৮",
+        "২৮ জুলাই ১৯১৯",
+        "১ সেপ্টেম্বর ১৯১৮",
+        "৬ আগস্ট ১৯২০"
       ],
       "correct": 0
     },
     {
-      "question": "Choose the correct form of the verb: By next June, they ___ (complete) the project.",
+      "question": "প্রথম বিশ্বযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট কে ছিলেন?",
       "options": [
-        "will complete",
-        "have completed",
-        "will have completed",
-        "completed"
+        "ফ্রাঙ্কলিন রুজভেল্ট",
+        "হ্যারি ট্রুম্যান",
+        "উড্রো উইলসন",
+        "আইজেনহাওয়ার"
       ],
       "correct": 2
     },
     {
-      "question": "Choose the correct passive form of the imperative sentence: 'Close the door.'",
+      "question": "অস্ট্রিয়ার যুবরাজ ফ্রানজ ফার্দিনান্দ কোথায় নিহত হন?",
+      "options": ["সারায়েভো", "বার্লিন", "প্যারিস", "অস্ট্রিয়া"],
+      "correct": 0
+    },
+    {
+      "question": "প্রথম বিশ্বযুদ্ধের সময়কাল কত?",
+      "options": ["১৯১০-১৯১৪", "১৯১৫-১৯১৯", "১৯১৪-১৯১৮", "১৯১৮-১৯২২"],
+      "correct": 2
+    },
+    {
+      "question": "ভার্সাই চুক্তি কোন দেশে স্বাক্ষরিত হয়?",
+      "options": ["ইংল্যান্ড", "আমেরিকা", "জার্মানি", "ফ্রান্স"],
+      "correct": 3
+    },
+    {
+      "question": "প্রথম বিশ্বযুদ্ধের অন্যতম প্রধান কারণ ছিল—",
       "options": [
-        "The door is closed.",
-        "Let the door be closed.",
-        "The door has closed.",
-        "Let the door close itself."
+        "উপনিবেশ দখলের দ্বন্দ্ব",
+        "হিটলারের নাৎসিবাদ",
+        "পার্ল হারবার আক্রমণ",
+        "জাতিপুঞ্জ এর ব্যর্থতা"
       ],
+      "correct": 0
+    },
+    {
+      "question": "প্রথম বিশ্বযুদ্ধে জার্মানির পক্ষে যুদ্ধ করেছিল কোন জোট?",
+      "options": ["মিত্রশক্তি", "কেন্দ্রীয় শক্তি", "অক্ষশক্তি", "ন্যাটো"],
       "correct": 1
     },
     {
-      "question": "What is the meaning of the idiom 'burn the midnight oil'?",
+      "question": "প্রথম বিশ্বযুদ্ধের অন্যতম দূরবর্তী কারণ ছিল—",
       "options": [
-        "To waste electricity at night",
-        "To work or study late into the night",
-        "To celebrate until midnight",
-        "To sleep very late in the morning"
+        "জাতীয়তাবাদ ও সাম্রাজ্যবাদ",
+        "পার্ল হারবার",
+        "হিটলারের উত্থান",
+        "জাপানের সম্প্রসারণ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "প্রথম বিশ্বযুদ্ধের সময় কোন দেশ নিরপেক্ষ থাকার চেষ্টা করেছিল কিন্তু পরে যোগ দেয়?",
+      "options": ["আমেরিকা", "জাপান", "ইতালি", "তুরস্ক"],
+      "correct": 0
+    },
+    {
+      "question": "শিল্পবিপ্লব শুরু হয় প্রথম কোন দেশে?",
+      "options": ["যুক্তরাষ্ট্র", "জার্মানি", "যুক্তরাজ্য", "ফ্রান্স"],
+      "correct": 2
+    },
+    {
+      "question": "বাংলাদেশ-মিয়ানমার সমুদ্রসীমা বিরোধ নিষ্পত্তি হয় কোন সালে?",
+      "options": ["২০১০", "২০১২", "২০১৪", "২০১৬"],
+      "correct": 1
+    },
+    {
+      "question": "‘মুক্তদ্বার নীতি’ (Open Door Policy) কোন দেশের সাথে সংশ্লিষ্ট?",
+      "options": ["চীন", "জাপান", "রশিয়া", "যুক্তরাজ্য"],
+      "correct": 0
+    },
+    {
+      "question": "দ্বিতীয় বিশ্বযুদ্ধ কবে শুরু হয়?",
+      "options": [
+        "১ সেপ্টেম্বর ১৯৩৮",
+        "১ সেপ্টেম্বর ১৯৩৯",
+        "৭ ডিসেম্বর ১৯৪১",
+        "৬ জুন ১৯৪৪"
       ],
       "correct": 1
     },
     {
-      "question": "Choose the correct Bangla translation of: 'Do not count your chickens before they hatch.'",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধের প্রত্যক্ষ কারণ কী ছিল?",
       "options": [
-        "ডিম ফোটার আগে মুরগির ছানা গুনে ফেলো না।",
-        "মুরগির ছানা ডিম পাড়ার আগে গুনে নাও।",
-        "ডিম ফুটলে মুরগির ছানা গুনতে ভুলবে না।",
-        "মুরগির ছানা কখনো ডিমের মধ্যে থাকে না।"
+        "সারায়েভো হত্যাকাণ্ড",
+        "জার্মানির পোল্যান্ড আক্রমণ",
+        "ভার্সাই চুক্তি স্বাক্ষর",
+        "লীগ অব নেশনসের গঠন"
       ],
-      "correct": 0
-    },
-    {
-      "question": "Choose the antonym of 'generous'.",
-      "options": ["Kind", "Charitable", "Helpful", "Stingy"],
-      "correct": 3
-    },
-    {
-      "question": "Identify the figure of speech in: 'The wind whispered through the trees.'",
-      "options": ["Personification", "Metaphor", "Simile", "Oxymoron"],
-      "correct": 0
-    },
-    {
-      "question": "Choose the correct indirect speech: Rafi said, \"We will visit Cox's Bazar tomorrow.\"",
-      "options": [
-        "Rafi said that we will visit Cox's Bazar tomorrow.",
-        "Rafi said that they will visit Cox's Bazar tomorrow.",
-        "Rafi said that they would visit Cox's Bazar yesterday.",
-        "Rafi said that they would visit Cox's Bazar the following day."
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Choose the correct passive form of: 'The police arrested the suspect last night.'",
-      "options": [
-        "The suspect is arrested by the police last night.",
-        "The suspect had arrested the police last night.",
-        "The suspect was arrested by the police last night.",
-        "The police were arrested by the suspect last night."
-      ],
-      "correct": 2
-    },
-    {
-      "question": "In the sentence 'The girl in the red dress won the prize,' what is 'in the red dress'?",
-      "options": [
-        "An adverb phrase",
-        "A noun clause",
-        "An adjective phrase",
-        "A verb phrase"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "In the sentence 'Although he was exhausted, he finished the work,' what type of clause is 'Although he was exhausted'?",
-      "options": [
-        "A noun clause",
-        "An adjective clause",
-        "An adverb clause",
-        "A main clause"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "What is the meaning of the idiom 'spill the beans'?",
-      "options": [
-        "To reveal a secret",
-        "To waste food",
-        "To make a careless mistake",
-        "To tell an amusing story"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Choose the antonym of 'expand'.",
-      "options": ["Enlarge", "Contract", "Extend", "Increase"],
       "correct": 1
     },
     {
-      "question": "Identify the figure of speech in: 'All the world's a stage.'",
-      "options": ["Simile", "Personification", "Hyperbole", "Metaphor"],
-      "correct": 3
-    },
-    {
-      "question": "Choose the correct form of the verb: If he ___ (study) harder, he would have passed.",
-      "options": ["studied", "would study", "had studied", "has studied"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct version: 'One of my friends live in Chattogram.'",
+      "question": "হিটলার সোভিয়েত ইউনিয়ন আক্রমণের পরিকল্পনার নাম কী ছিল?",
       "options": [
-        "One of my friends lives in Chattogram.",
-        "One of my friends living in Chattogram.",
-        "One of my friends are living in Chattogram.",
-        "One of my friends have lived in Chattogram."
+        "অপারেশন বারবারোসা",
+        "অপারেশন ওভারলর্ড",
+        "অপারেশন সি লায়ন",
+        "অপারেশন টর্চ"
       ],
       "correct": 0
     },
     {
-      "question": "In the sentence 'The man who lives next door is a doctor,' what type of clause is 'who lives next door'?",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধে অক্ষশক্তির প্রধান দেশগুলো কী ছিল?",
       "options": [
-        "A noun clause",
-        "An adverb clause",
-        "A coordinate clause",
-        "An adjective clause"
+        "জার্মানি, ইতালি, জাপান",
+        "ব্রিটেন, ফ্রান্স, আমেরিকা",
+        "ব্রিটেন, ফ্রান্স, আমেরিকা",
+        "জার্মানি, রাশিয়া, ইতালি"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
-      "question": "What is the sentence type of 'Because the road was flooded, we took another route.'?",
-      "options": ["Simple", "Compound", "Compound-complex", "Complex"],
-      "correct": 3
+      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময়কাল কত?",
+      "options": ["১৯১৪-১৯১৮", "১৯৩৯-১৯৪৫", "১৯৪১-১৯৪৫", "১৯৪৫-১৯৫০"],
+      "correct": 1
     },
     {
-      "question": "Choose the correct version: 'The list of items are on the desk.'",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধে মিত্রশক্তির প্রধান দেশগুলো কী ছিল? ",
       "options": [
-        "The list of items am on the desk.",
-        "The list of items were on the desk.",
-        "The list of items is on the desk.",
-        "The list of items have been on the desk."
+        "জাপান, চীন, ইতালি",
+        "জার্মানি, ইতালি, জাপান",
+        "ব্রিটেন, আমেরিকা, সোভিয়েত ইউনিয়ন",
+        "ফ্রান্স, জার্মানি, রাশিয়া"
       ],
       "correct": 2
     },
     {
-      "question": "Choose the correct imperative transformation of: 'We should help the poor.'",
+      "question": "জাপান পার্ল হারবার আক্রমণ করে কোন তারিখে?",
       "options": [
-        "We are helping the poor.",
-        "Should we help the poor?",
-        "Let the poor help us.",
-        "Let us help the poor."
+        "৭ ডিসেম্বর ১৯৪১",
+        "৬ আগস্ট ১৯৪৫",
+        "১ সেপ্টেম্বর ১৯৩৯",
+        "৬ জুন ১৯৪৪"
       ],
-      "correct": 3
-    },
-    {
-      "question": "What is the meaning of the idiom 'break the ice'?",
-      "options": [
-        "To end a friendship suddenly",
-        "To destroy something made of ice",
-        "To make a difficult situation worse",
-        "To make people feel more relaxed at the beginning of a meeting"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "What is the sentence type of 'The sun set, and the stars appeared.'?",
-      "options": ["Compound", "Simple", "Complex", "Compound-complex"],
       "correct": 0
     },
     {
-      "question": "Choose the appropriate preposition: We congratulated her ___ her success.",
-      "options": ["on", "for", "at", "with"],
-      "correct": 0
+      "question": "পার্ল হারবার কোথায় অবস্থিত?",
+      "options": ["রাশিয়া", "হাওয়াই দ্বীপ", "ফ্রান্স", "জার্মানি"],
+      "correct": 1
     },
     {
-      "question": "In the sentence 'Honesty is the best policy,' what part of speech is 'Honesty'?",
-      "options": ["Verb", "Adjective", "Noun", "Adverb"],
+      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট কে ছিলেন (মূল সময়)?",
+      "options": [
+        "উড্রো উইলসন",
+        "ফ্রাঙ্কলিন ডি. রুজভেল্ট",
+        "হ্যারি ট্রুম্যান",
+        "আইজেনহাওয়ার"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশ প্রথম টেস্ট ক্রিকেট খেলে কোন দলের বিপক্ষে?",
+      "options": ["শ্রিলঙ্কা", "ভারত", "পাকিস্তান", "ইংল্যান্ড"],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি?",
+      "options": ["সন্দ্বীপ", "কুতুবদিয়া", "সেন্ট মার্টিন", "নিঝুম দ্বীপ"],
       "correct": 2
     },
     {
-      "question": "Choose the correct passive form of: 'Has anyone informed the manager?'",
+      "question": "‘আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি’ গানটির সুরকার কে?",
       "options": [
-        "Has the manager informed anyone?",
-        "Was anyone informed by the manager?",
-        "Had the manager been informing?",
-        "Has the manager been informed?"
+        "আব্দুল লতিফ",
+        "আলতাফ মাহমুদ",
+        "খান আতাউর রহমান",
+        "সত্যেন সেন"
       ],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশের প্রথম গ্যাসক্ষেত্র কোনটি আবিষ্কৃত হয়?",
+      "options": ["তিতাস", "হরিপুর", "রশিদপুর", "বাখরাবাদ"],
+      "correct": 1
+    },
+    {
+      "question": "ভূমধ্যসাগর ও লোহিত সাগরকে সংযোগকারী খালের নাম কী??",
+      "options": ["পানামা খাল", "সুয়েজ খাল", "কিল খাল", "ইরি খাল"],
+      "correct": 1
+    },
+    {
+      "question": "গ্রিনিচ মান সময় (GMT) অপেক্ষা বাংলাদেশের সময় কত ঘণ্টা এগিয়ে?",
+      "options": ["৫ ঘণ্টা", "৫ ঘণ্টা ৩০ মিনিট", "৬ ঘণ্টা", "৬ ঘণ্টা ৩০ মিনিট"],
+      "correct": 1
+    },
+    {
+      "question": "দক্ষিণ আমেরিকার দীর্ঘতম পর্বতমালা কোনটি?",
+      "options": ["রকি", " আটলাস", "আল্পস", "আন্দিজ"],
       "correct": 3
     },
     {
-      "question": "Choose the correct Bangla translation of: 'Where there is a will, there is a way.'",
-      "options": [
-        "যেখানে রাস্তা আছে, সেখানে ইচ্ছা থাকে।",
-        "ইচ্ছা কখনো কোনো পথ খুঁজে পায় না।",
-        "উপায় থাকলে ইচ্ছার প্রয়োজন হয় না।",
-        "ইচ্ছা থাকলে উপায় হয়।"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Choose the correct English translation of: “বৃষ্টি থামলে আমরা বাইরে যাব।”",
-      "options": [
-        "We went outside when the rain will stop.",
-        "We will go outside when the rain will stop.",
-        "We go outside when the rain stopped.",
-        "We will go outside when the rain stops."
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Choose the correct word: He is a ___ driver.",
-      "options": ["carefully", "carefulness", "careful", "care"],
+      "question": "আসিয়ানের সদর দপ্তর কোথায়?",
+      "options": ["ব্যাংকক", "সিঙ্গাপুর", "জাকার্তা", "কুয়ালালামপুর"],
       "correct": 2
     },
     {
-      "question": "Choose the correct indirect speech: She said to me, \"I have completed my assignment.\"",
+      "question": "পৃথিবীর ছাদ বলা হয় কোন মালভূমিকে?",
       "options": [
-        "She told me that she had completed her assignment.",
-        "She told me that I have completed my assignment.",
-        "She said me that she completed my assignment.",
-        "She told to me that she has completed her assignment."
+        "পামির মালভূমি",
+        "তিব্বত মালভূমি",
+        "আনাতোলিয়া মালভূমি",
+        "কলোরাডো মালভূমি"
       ],
       "correct": 0
+    },
+    {
+      "question": "ফিফা বিশ্বকাপ ফুটবলের প্রথম আসর অনুষ্ঠিত হয় কোথায়?",
+      "options": ["উরুগুয়েতে", "ব্রাজিল", "ব্রিটেন", "আর্জেনটিনা"],
+      "correct": 0
+    },
+    {
+      "question": "অলিম্পিক গেমসের জন্মস্থান হিসেবে পরিচিত কোন দেশ?",
+      "options": ["ইতালি", "গ্রিস", "জার্মানি", "ফ্রান্স"],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশ কত সালে প্রথম আইসিসি ক্রিকেট বিশ্বকাপে অংশগ্রহণ করে?",
+      "options": ["১৯৯২", "১৯৯৬", "১৯৯৯", "২০০৩"],
+      "correct": 2
+    },
+    {
+      "question": "ফিফার সদর দপ্তর কোথায়?",
+      "options": ["লন্ডন", "প্যারিস", "মাদ্রিদ", "জুরিখ"],
+      "correct": 3
     }
   ]
 }

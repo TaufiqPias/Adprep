@@ -18,6 +18,9 @@
   <body>
     <!-- 1. START SCREEN -->
     <main class="container" id="start-screen">
+      <div class="brand-bar">
+        <img src="Logo.svg" alt="Logo" class="brand-logo" />
+      </div>
       <header class="hero">
         <div class="exam-date" id="exam-date"></div>
         <h1 id="exam-title">Admission Preparation</h1>
@@ -101,6 +104,7 @@
             <div class="bar-title" id="bar-title">Admission Preparation</div>
             <div class="bar-counter" id="q-counter">Question 1 of 50</div>
           </div>
+          <img src="Logo.svg" alt="Logo" class="brand-logo topbar-logo" />
           <div class="timer" id="timer" role="timer" aria-live="off">
             <i class="fas fa-clock"></i> <span id="timer-text">30:00</span>
           </div>
@@ -159,6 +163,7 @@
 
     <!-- 3. RESULT SCREEN -->
     <div class="container result-container" id="result-screen" hidden>
+      <img src="Logo.svg" alt="Logo" class="brand-logo result-logo" />
       <h2>Exam results</h2>
       <div class="score" id="score">0/50</div>
       <div class="score-text" id="score-text"></div>
@@ -212,9 +217,14 @@
         </div>
       </div>
 
-      <button type="button" class="btn-home" id="home-btn">
-        <i class="fas fa-home"></i> Back to home
-      </button>
+      <div class="result-actions">
+        <button type="button" class="btn-pdf" id="pdf-btn">
+          <i class="fas fa-file-pdf"></i> Download questions &amp; answers (PDF)
+        </button>
+        <button type="button" class="btn-home" id="home-btn">
+          <i class="fas fa-home"></i> Back to home
+        </button>
+      </div>
     </div>
 
     <!-- Submit confirmation -->
@@ -243,6 +253,10 @@
       <span id="notification-text"></span>
     </div>
 
+    <script src="oeprotect.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="oescript.js"></script>
+    <script src="oepdf.js"></script>
   </body>
 </html>

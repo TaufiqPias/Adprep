@@ -573,3 +573,74 @@ function showNotification(message, isSuccess = false) {
 }
 
 document.addEventListener("DOMContentLoaded", initExam);
+
+/* oeprotect.js - discourages copying of exam content.
+   Load this BEFORE oescript.js. Name/class inputs stay fully usable. */
+(() => {
+  "use strict";
+
+  // 1. CSS: no text selection, no long-press menu, blank print output
+  const style = document.createElement("style");
+  style.textContent = `
+    body {
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+    input, textarea {
+      -webkit-user-select: text;
+      user-select: text;
+    }
+    img { -webkit-user-drag: none; }
+    @media print {
+      body * { display: none !important; }
+      body::before {
+        content: "Printing is disabled.";
+        display: block;
+        padding: 40px;
+        font: 20px sans-serif;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+
+  const isField = (el) =>
+    el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA");
+
+  // 2. Block copy / cut / select / drag / right-click outside input fields
+  ["copy", "cut", "selectstart", "dragstart", "contextmenu"].forEach((type) =>
+    document.addEventListener(
+      type,
+      (e) => {
+        if (!isField(e.target)) e.preventDefault();
+      },
+      true,
+    ),
+  );
+
+  // 3. Block shortcuts: copy, select all, save, print, view-source, devtools
+  document.addEventListener(
+    "keydown",
+    (e) => {
+      const k = e.key.toLowerCase();
+      const ctrl = e.ctrlKey || e.metaKey;
+      const field = isField(e.target);
+
+      const blocked =
+        e.key === "F12" ||
+        (ctrl && e.shiftKey && ["i", "j", "c"].includes(k)) ||
+        (ctrl && ["u", "s", "p"].includes(k)) ||
+        (!field && ctrl && ["c", "x", "a"].includes(k)) ||
+        e.key === "PrintScreen";
+
+      if (blocked) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (e.key === "PrintScreen" && navigator.clipboard) {
+          navigator.clipboard.writeText("").catch(() => {});
+        }
+      }
+    },
+    true,
+  );
+})();
