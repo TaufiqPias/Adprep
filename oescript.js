@@ -141,6 +141,18 @@ function bindEvents() {
   });
   $("lb-refresh").addEventListener("click", () => loadBoard("result"));
   $("copy-link-btn").addEventListener("click", copyLink);
+  // (i) buttons in the results tables (phone view): show / hide the details
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".info-btn");
+    if (!btn) return;
+    const row = btn.closest("tr");
+    const detail = row.nextElementSibling;
+    if (!detail) return;
+    const open = !detail.classList.contains("open");
+    detail.classList.toggle("open", open);
+    row.classList.toggle("expanded", open);
+    btn.setAttribute("aria-expanded", String(open));
+  });
   $("palette").addEventListener("click", (e) => {
     const btn = e.target.closest(".pal");
     if (btn) goTo(Number(btn.dataset.i));
@@ -697,19 +709,46 @@ function boardRowHtml(r, i, myId) {
   const cls = [i < 3 ? `top${i + 1}` : "", mine ? "me" : ""]
     .filter(Boolean)
     .join(" ");
+  const set = escapeHtml(r.set || "\u2013");
+  const pct = `${r.percentage.toFixed(1)}%`;
+  const pos = ordinal(i + 1);
+  const attr = (extra) => {
+    const c = [extra, cls].filter(Boolean).join(" ");
+    return c ? ` class="${c}"` : "";
+  };
+  // On phones only Name, Class, Score and Time Taken show; the (i) button
+  // reveals the rest in the detail row underneath.
   return `
-    <tr${cls ? ` class="${cls}"` : ""}>
+    <tr${attr("main")}>
       <td>${escapeHtml(r.name)}</td>
       <td>${escapeHtml(r.class)}</td>
-      <td>${escapeHtml(r.set || "\u2013")}</td>
+      <td class="x">${set}</td>
       <td>${r.score.toFixed(2)}</td>
-      <td>${total}</td>
-      <td>${r.correct}</td>
-      <td>${r.wrong}</td>
-      <td>${r.unanswered}</td>
-      <td>${r.percentage.toFixed(1)}%</td>
+      <td class="x">${total}</td>
+      <td class="x">${r.correct}</td>
+      <td class="x">${r.wrong}</td>
+      <td class="x">${r.unanswered}</td>
+      <td class="x">${pct}</td>
       <td>${fmtTaken(r.timeSeconds)}</td>
-      <td class="rank">${ordinal(i + 1)}</td>
+      <td class="x rank">${pos}</td>
+      <td class="info-cell">
+        <button type="button" class="info-btn" aria-expanded="false" aria-label="More information about ${escapeHtml(r.name)}">
+          <i class="fas fa-circle-info"></i>
+        </button>
+      </td>
+    </tr>
+    <tr${attr("detail-row")}>
+      <td colspan="5">
+        <dl class="detail-list">
+          <div><dt>Set</dt><dd>${set}</dd></div>
+          <div><dt>Total Marks</dt><dd>${total}</dd></div>
+          <div><dt>Correct</dt><dd>${r.correct}</dd></div>
+          <div><dt>Wrong</dt><dd>${r.wrong}</dd></div>
+          <div><dt>Unanswered</dt><dd>${r.unanswered}</dd></div>
+          <div><dt>Percentage</dt><dd>${pct}</dd></div>
+          <div><dt>Position</dt><dd>${pos}</dd></div>
+        </dl>
+      </td>
     </tr>`;
 }
 

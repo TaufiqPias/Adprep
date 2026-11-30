@@ -821,7 +821,8 @@ button:disabled {
   z-index: 1;
 }
 
-.leaderboard-table tr:nth-child(even) td {
+.leaderboard-table tr:nth-child(4n + 3) td,
+.leaderboard-table tr:nth-child(4n + 4) td {
   background: var(--mint);
 }
 
@@ -839,7 +840,56 @@ button:disabled {
   font-weight: 700;
 }
 
+.leaderboard-table .info-col,
+.leaderboard-table .info-cell,
+.leaderboard-table .detail-row {
+  display: none;
+}
+
+.info-btn {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--primary);
+  font-size: 18px;
+  line-height: 1;
+}
+.info-btn[aria-expanded="true"] {
+  background: var(--primary);
+  color: #fff;
+}
+
+.detail-list {
+  display: flex;
+  flex-direction: column;
+  max-width: 320px;
+  margin: 0 auto;
+}
+.detail-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.detail-list div:last-child {
+  border-bottom: none;
+}
+.detail-list dt {
+  color: var(--muted);
+}
+.detail-list dd {
+  font-weight: 700;
+}
+
+.leaderboard-table .detail-row.me td {
+  box-shadow: inset 0 -2px 0 var(--primary);
+}
+
 .rank {
+  white-space: nowrap;
   font-weight: 700;
   color: var(--deep);
   width: 1%;
@@ -959,15 +1009,68 @@ button:disabled {
     width: min(100%, 190px);
     margin-bottom: 8px;
   }
+  /* Header on phones: title + counter on the left (max 3 lines),
+     clock in the upper-right corner, small logo under the clock */
   .topbar-row {
-    grid-template-columns: 1fr auto auto;
-    gap: 8px;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    column-gap: 8px;
+    row-gap: 6px;
+    align-items: start;
+  }
+  .topbar-row .bar-info {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    min-width: 0;
+  }
+  .topbar-row .timer {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    padding: 4px 10px;
+    font-size: 13px;
+  }
+  .topbar-row .logo-badge {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+    padding: 3px 8px;
+    border-radius: 7px;
   }
   .topbar-logo {
-    height: 29px; /* 22px x 1.3 */
+    height: 20px;
   }
-  .logo-badge {
-    padding: 3px 9px;
+  .bar-title {
+    font-size: 14px;
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .bar-counter {
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Results table on phones: Name, Class, Score, Time Taken + (i) for the rest */
+  .leaderboard-table .x {
+    display: none;
+  }
+  .leaderboard-table .info-col,
+  .leaderboard-table .info-cell {
+    display: table-cell;
+    width: 1%;
+    text-align: center;
+  }
+  .leaderboard-table .detail-row.open {
+    display: table-row;
+  }
+  .leaderboard-table td:first-child {
+    white-space: normal;
+    min-width: 90px;
   }
   .btn-copy {
     margin-left: 0;
@@ -1015,6 +1118,19 @@ button:disabled {
   }
   .modal-box {
     padding: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .bar-title {
+    font-size: 13px;
+  }
+  .topbar-logo {
+    height: 17px;
+  }
+  .topbar-row .timer {
+    font-size: 12px;
+    padding: 3px 8px;
   }
 }
 
