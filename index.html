@@ -40,14 +40,24 @@
         </div>
       </header>
 
+      <section class="challenge" aria-label="Open challenge">
+        <i class="fas fa-trophy" aria-hidden="true"></i>
+        <p>
+          These Exams are open for all. <strong>Challenge anyone to beat your
+          score.</strong>
+        </p>
+        <button type="button" class="btn-copy" id="copy-link-btn">
+          <i class="fas fa-link"></i> <span id="copy-link-label">Copy Link</span>
+        </button>
+      </section>
+
       <section class="exam-info">
         <h2>Before you begin</h2>
         <ul>
           <li>
-            This test has
-            <strong><span id="info-questions">50</span> questions</strong> worth
-            <strong><span id="info-marks">50</span> marks</strong>. You get 1
-            mark for each correct answer.
+            <strong><span id="info-questions">50</span> questions</strong>,
+            <strong><span id="info-marks">50</span> marks</strong>. 1 mark for
+            each correct answer.
           </li>
           <li>
             <strong><span id="info-negative">0.25</span> mark</strong> is
@@ -57,18 +67,22 @@
             You have <strong><span id="info-minutes">30</span> minutes</strong>.
             The exam submits automatically when time runs out.
           </li>
-          <li>You cannot change an answer once you select it.</li>
           <li>
-            Press <strong>Skip</strong> to move on. Use the question numbers at
-            the bottom of the page to return to any skipped question with one
-            click.
+            You are given one of four sets
+            (<strong>A, B, C or D</strong>) <strong>at random</strong>. All sets
+            have the same questions in a different order.
+          </li>
+          <li>
+            You cannot change an answer once you select it. Press
+            <strong>Skip</strong> to move on, and use the question numbers at
+            the bottom to return to any skipped question.
           </li>
         </ul>
       </section>
 
       <form class="start-form" id="start-form" autocomplete="off">
         <div class="student-info">
-          <div class="input-group">
+          <div class="input-group grow">
             <label for="student-name">Your name</label>
             <input
               type="text"
@@ -80,19 +94,32 @@
           </div>
           <div class="input-group">
             <label for="student-class">Your class</label>
-            <input
-              type="text"
-              id="student-class"
-              placeholder="e.g. Class 11 or 12 or Admission"
-              maxlength="40"
-              required
-            />
+            <select id="student-class" required>
+              <option value="" selected disabled>Select class</option>
+              <option value="Class 09">Class 09</option>
+              <option value="Class 10">Class 10</option>
+              <option value="Class 11">Class 11</option>
+              <option value="Class 12">Class 12</option>
+              <option value="Admission">Admission</option>
+              <option value="Job Seeker">Job Seeker</option>
+              <option value="BCS">BCS</option>
+            </select>
           </div>
         </div>
         <p class="form-error" id="start-error" role="alert"></p>
-        <button type="submit" class="btn-start" id="start-btn" disabled>
-          <i class="fas fa-play"></i> Start Exam
-        </button>
+        <div class="start-actions">
+          <button type="submit" class="btn-start" id="start-btn" disabled>
+            <i class="fas fa-play"></i> Start Exam
+          </button>
+          <button
+            type="button"
+            class="btn-results"
+            id="results-btn"
+            disabled
+          >
+            <i class="fas fa-ranking-star"></i> Check Results
+          </button>
+        </div>
       </form>
     </main>
 
@@ -104,9 +131,11 @@
             <div class="bar-title" id="bar-title">Admission Preparation</div>
             <div class="bar-counter" id="q-counter">Question 1 of 50</div>
           </div>
-          <img src="Logo.svg" alt="Logo" class="brand-logo topbar-logo" />
           <div class="timer" id="timer" role="timer" aria-live="off">
             <i class="fas fa-clock"></i> <span id="timer-text">30:00</span>
+          </div>
+          <div class="logo-badge">
+            <img src="Logo.svg" alt="Logo" class="brand-logo topbar-logo" />
           </div>
         </div>
         <div class="progress-bar" aria-hidden="true">
@@ -179,7 +208,8 @@
           <span>Name:</span><span id="res-name"></span>
         </div>
         <div class="summary-item">
-          <span>Class:</span><span id="res-class"></span>
+          <span>Class / set:</span
+          ><span><span id="res-class"></span> &bull; <span id="res-set"></span></span>
         </div>
         <div class="summary-item">
           <span>Total questions:</span><span id="total-questions">50</span>
@@ -200,21 +230,36 @@
       </div>
 
       <div class="leaderboard">
-        <h3>Leaderboard (this device)</h3>
-        <div class="table-wrap">
+        <div class="board-head">
+          <h3>Leaderboard &ndash; all participants</h3>
+          <button type="button" class="btn-prev btn-sm" id="lb-refresh">
+            <i class="fas fa-rotate"></i> Refresh
+          </button>
+        </div>
+        <p class="board-status" id="lb-status" role="status"></p>
+        <div class="table-wrap" id="lb-wrap" hidden>
           <table class="leaderboard-table">
             <thead>
               <tr>
-                <th>Rank</th>
                 <th>Name</th>
                 <th>Class</th>
+                <th>Set</th>
                 <th>Score</th>
-                <th>Time</th>
+                <th>Total Marks</th>
+                <th>Correct</th>
+                <th>Wrong</th>
+                <th>Unanswered</th>
+                <th>Percentage</th>
+                <th>Time Taken</th>
+                <th>Position</th>
               </tr>
             </thead>
             <tbody id="leaderboard-body"></tbody>
           </table>
         </div>
+        <p class="board-note">
+          Ranked by highest score. Same score: less time ranks higher.
+        </p>
       </div>
 
       <div class="result-actions">
@@ -244,6 +289,63 @@
           <button type="button" class="btn-submit" id="confirm-ok">
             Submit now
           </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- All results (opened from the home page) -->
+    <div class="modal" id="results-modal" hidden>
+      <div
+        class="modal-box results-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="results-title"
+      >
+        <div class="results-head">
+          <div>
+            <h3 id="results-title">
+              <i class="fas fa-ranking-star"></i> Results
+            </h3>
+            <div class="results-sub" id="results-sub"></div>
+          </div>
+          <button
+            type="button"
+            class="icon-btn"
+            id="rm-close"
+            aria-label="Close results"
+          >
+            <i class="fas fa-xmark"></i>
+          </button>
+        </div>
+        <p class="board-status" id="rm-status" role="status"></p>
+        <div class="table-wrap board-scroll" id="rm-wrap" hidden>
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Set</th>
+                <th>Score</th>
+                <th>Total Marks</th>
+                <th>Correct</th>
+                <th>Wrong</th>
+                <th>Unanswered</th>
+                <th>Percentage</th>
+                <th>Time Taken</th>
+                <th>Position</th>
+              </tr>
+            </thead>
+            <tbody id="rm-body"></tbody>
+          </table>
+        </div>
+        <p class="board-note">
+          Ranked by highest score. Same score: less time ranks higher.
+        </p>
+        <div class="modal-actions">
+          <button type="button" class="btn-prev" id="rm-refresh">
+            <i class="fas fa-rotate"></i> Refresh
+          </button>
+          <button type="button" class="btn-next" id="rm-done">Close</button>
         </div>
       </div>
     </div>

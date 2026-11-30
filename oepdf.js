@@ -35,7 +35,7 @@
         const isCorrect = j === q.correct;
         const isWrong = j === picked && !isCorrect;
         let bg = "#fff";
-        let border = "#cfd9d2";
+        let border = "#ddd5c3";
         let mark = "";
         if (isCorrect) {
           bg = "#d9f2df";
@@ -57,21 +57,21 @@
       ? "display:grid;grid-template-columns:1fr 1fr;gap:3px 5px;"
       : "display:flex;flex-direction:column;gap:3px;";
 
-    return `<div style="width:${COL_W}px;box-sizing:border-box;padding:0 0 7px;margin:0 0 7px;border-bottom:1px dashed #d3ddd6;font-family:${FONT};font-size:11.5px;line-height:1.35;color:#17211b;">
+    return `<div style="width:${COL_W}px;box-sizing:border-box;padding:0 0 7px;margin:0 0 7px;border-bottom:1px dashed #e0d8c6;font-family:${FONT};font-size:11.5px;line-height:1.35;color:#1e3b2f;">
       <div style="font-weight:700;font-size:12px;margin-bottom:4px;word-break:break-word;">${i + 1}. ${escapeHtml(q.question)}</div>
       <div style="${layout}">${opts}</div>
     </div>`;
   }
 
   function headerHtml() {
-    return `<div style="width:${PAGE_W - PAD_X * 2}px;box-sizing:border-box;border-bottom:3px solid #1f7a45;padding-bottom:7px;margin-bottom:10px;font-family:${FONT};">
-      <div style="font-size:18px;font-weight:700;color:#0f3d27;">${escapeHtml(examTitle)}</div>
-      <div style="margin-top:3px;font-size:11.5px;color:#3d4d43;">
-        <b>${escapeHtml(result.name)}</b> &bull; ${escapeHtml(result.class)} &bull;
+    return `<div style="width:${PAGE_W - PAD_X * 2}px;box-sizing:border-box;border-bottom:3px solid #1e3b2f;padding-bottom:7px;margin-bottom:10px;font-family:${FONT};">
+      <div style="font-size:18px;font-weight:700;color:#1e3b2f;">${escapeHtml(examTitle)}</div>
+      <div style="margin-top:3px;font-size:11.5px;color:#4a5640;">
+        <b>${escapeHtml(result.name)}</b> &bull; ${escapeHtml(result.class)} &bull; Set ${escapeHtml(result.set)} &bull;
         Score <b>${result.score.toFixed(2)}/${result.totalMarks}</b> (${result.percentage.toFixed(1)}%) &bull;
         Correct ${result.correct} &bull; Wrong ${result.wrong} &bull; Unanswered ${result.unanswered}
       </div>
-      <div style="margin-top:3px;font-size:10.5px;color:#5b6b61;">
+      <div style="margin-top:3px;font-size:10.5px;color:#5d6a4f;">
         <b style="color:#1c6b34;">&#10003; green</b> = correct answer &nbsp;
         <b style="color:#9b1c28;">&#10007; red</b> = your wrong answer
       </div>
@@ -138,7 +138,7 @@
     el.innerHTML =
       (index === 0 ? headerHtml() : "") +
       `<div style="display:flex;gap:${COL_GAP}px;align-items:flex-start;">${cols}</div>
-       <div style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:${FONT};font-size:10px;color:#7a8a80;">
+       <div style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:${FONT};font-size:10px;color:#6b7a5a;">
          ${escapeHtml(examTitle)} &bull; Page ${index + 1} of ${total}
        </div>`;
     return el;
@@ -165,7 +165,7 @@
     // Cover the page while the PDF pages are drawn behind it
     const overlay = document.createElement("div");
     overlay.style.cssText =
-      "position:fixed;inset:0;z-index:99999;background:rgba(15,61,39,.94);color:#fff;display:flex;align-items:center;justify-content:center;font:600 18px system-ui,sans-serif;";
+      "position:fixed;inset:0;z-index:99999;background:rgba(20,40,31,.94);color:#fff;display:flex;align-items:center;justify-content:center;font:600 18px system-ui,sans-serif;";
     overlay.innerHTML = '<span id="pdf-progress">Preparing your PDF\u2026</span>';
     const stage = document.createElement("div");
     stage.style.cssText = `position:absolute;top:0;left:0;width:${PAGE_W}px;z-index:1;background:#fff;`;

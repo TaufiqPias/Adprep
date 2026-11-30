@@ -10,6 +10,8 @@ const CONFIG = {
   correctMark: 1,
   negativeMark: 0.25,
   autoAdvanceMs: 1200, // pause after answering before moving on
+  sets: ["A", "B", "C", "D"], // every set has the same questions in a different order
+  shareUrl: "https://taufiqpias.github.io/Adprep/index.html", // used by the "Copy Link" button
   homeUrl: "/Adprep/index.html",
   // Paste the Web App URL you get after deploying Code.gs
   sheetUrl:
@@ -33,8 +35,11 @@ let advanceTimer = null;
 let notifyTimer = null;
 let examActive = false;
 let finished = false;
-let student = { name: "", class: "" };
+let originalQuestions = [];
+let setOrders = null;
+let student = { name: "", class: "", set: "" };
 let result = null;
+const boardToken = {};
 
 const $ = (id) => document.getElementById(id);
 const pad = (n) => String(n).padStart(2, "0");
@@ -68,7 +73,9 @@ async function initExam() {
       throw new Error("No questions found");
     }
 
-    questions = data.questions;
+    originalQuestions = data.questions;
+    questions = originalQuestions.slice();
+    setOrders = null;
     examTitle = data.testTitle || CONFIG.defaultTitle;
     durationSec = (Number(data.durationMinutes) || CONFIG.durationMinutes) * 60;
     userAnswers = Array(questions.length).fill(null);
@@ -97,6 +104,7 @@ async function initExam() {
     $("info-negative").textContent = CONFIG.negativeMark;
     $("timer-text").textContent = fmt(durationSec);
     $("start-btn").disabled = false;
+    $("results-btn").disabled = false;
   } catch (error) {
     console.error("Error loading questions:", error);
     $("start-error").textContent =
@@ -124,6 +132,15 @@ function bindEvents() {
     () => (window.location.href = CONFIG.homeUrl),
   );
   $("retry-btn").addEventListener("click", sendToSheet);
+  $("results-btn").addEventListener("click", openResults);
+  $("rm-refresh").addEventListener("click", () => loadBoard("modal"));
+  $("rm-close").addEventListener("click", closeResults);
+  $("rm-done").addEventListener("click", closeResults);
+  $("results-modal").addEventListener("click", (e) => {
+    if (e.target === $("results-modal")) closeResults();
+  });
+  $("lb-refresh").addEventListener("click", () => loadBoard("result"));
+  $("copy-link-btn").addEventListener("click", copyLink);
   $("palette").addEventListener("click", (e) => {
     const btn = e.target.closest(".pal");
     if (btn) goTo(Number(btn.dataset.i));
@@ -142,16 +159,113 @@ function bindEvents() {
 }
 
 /* ============================================================
+   Sets (A, B, C, D): same questions, different order
+   Orders are seeded by test title + set letter, so Set A is the
+   same for everyone. No two sets share an order, and (when the
+   number of questions allows) no question sits at the same
+   position in two different sets.
+   ============================================================ */
+function hashString(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function seededRandom(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function seededShuffle(n, rand) {
+  const a = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function buildSetOrders(n, title) {
+  const orders = {};
+  const taken = [];
+  const sameOrder = (a, b) => a.every((q, i) => q === b[i]);
+  const clash = (a, b) => a.some((q, i) => q === b[i]);
+
+  CONFIG.sets.forEach((letter) => {
+    let chosen = null;
+    let fallback = null;
+    let last = null;
+    for (let attempt = 0; attempt < 3000; attempt++) {
+      const order = seededShuffle(
+        n,
+        seededRandom(hashString(`${title}|${letter}|${attempt}`)),
+      );
+      last = order;
+      if (taken.some((o) => sameOrder(o, order))) continue;
+      if (!fallback) fallback = order;
+      if (!taken.some((o) => clash(o, order))) {
+        chosen = order;
+        break;
+      }
+    }
+    chosen = chosen || fallback || last;
+    orders[letter] = chosen;
+    taken.push(chosen);
+  });
+  return orders;
+}
+
+// Pick one of the sets at random for each student
+function randomSet() {
+  const n = CONFIG.sets.length;
+  let i;
+  if (window.crypto && crypto.getRandomValues) {
+    const a = new Uint32Array(1);
+    crypto.getRandomValues(a);
+    i = a[0] % n;
+  } else {
+    i = Math.floor(Math.random() * n);
+  }
+  return CONFIG.sets[i];
+}
+
+function orderedQuestions(set) {
+  if (!setOrders) {
+    setOrders = buildSetOrders(originalQuestions.length, examTitle);
+  }
+  const order = setOrders[set] || setOrders[CONFIG.sets[0]];
+  return order.map((i) => originalQuestions[i]);
+}
+
+/* ============================================================
    Start / timer
    ============================================================ */
 function startExam() {
   const name = $("student-name").value.trim();
-  const cls = $("student-class").value.trim();
+  const cls = $("student-class").value;
   if (!name || !cls) {
-    $("start-error").textContent = "Please enter both your name and class.";
+    $("start-error").textContent =
+      "Please enter your name and choose your class.";
     return;
   }
-  student = { name, class: cls };
+  $("start-error").textContent = "";
+  const set = randomSet(); // assigned automatically
+  student = { name, class: cls, set };
+
+  // Apply the chosen set: same questions, different order
+  questions = orderedQuestions(set);
+  userAnswers = Array(questions.length).fill(null);
+  visited = new Set();
+  current = 0;
+  $("bar-title").textContent = `${examTitle} \u2022 Set ${set}`;
 
   $("start-screen").hidden = true;
   $("exam-screen").hidden = false;
@@ -348,6 +462,10 @@ function updateChrome() {
 }
 
 function onKeyDown(e) {
+  if (e.key === "Escape" && !$("results-modal").hidden) {
+    closeResults();
+    return;
+  }
   if (e.key === "Escape" && !$("confirm-modal").hidden) {
     $("confirm-modal").hidden = true;
     return;
@@ -409,6 +527,7 @@ function computeResult() {
     test: examTitle,
     name: student.name,
     class: student.class,
+    set: student.set,
     score: Number(score.toFixed(2)),
     totalMarks,
     correct,
@@ -438,6 +557,7 @@ function finishExam(timedOut) {
   $("score").textContent = `${result.score.toFixed(2)}/${result.totalMarks}`;
   $("res-name").textContent = result.name;
   $("res-class").textContent = result.class;
+  $("res-set").textContent = `Set ${result.set}`;
   $("correct-answers").textContent =
     `${result.correct} (${result.wrong} incorrect)`;
   $("unanswered").textContent = result.unanswered;
@@ -462,14 +582,15 @@ function finishExam(timedOut) {
   if (timedOut)
     showNotification("Time is up. Your exam was submitted automatically.");
 
-  saveLocalLeaderboard();
-  renderLeaderboard();
   sendToSheet();
 }
 
 /* ============================================================
-   Google Sheet
+   Google Sheet: send the result, and read everyone's results back
    ============================================================ */
+const sheetReady = () =>
+  Boolean(CONFIG.sheetUrl) && !CONFIG.sheetUrl.includes("PASTE_");
+
 function setSync(state, text) {
   const el = $("sync-status");
   el.className = `sync ${state}`;
@@ -478,13 +599,14 @@ function setSync(state, text) {
 }
 
 async function sendToSheet() {
-  if (!CONFIG.sheetUrl || CONFIG.sheetUrl.includes("PASTE_")) {
+  if (!sheetReady()) {
     console.warn("CONFIG.sheetUrl is not set, so the result was not sent.");
     setSync(
       "error",
       "Result not sent: the Google Sheet link has not been set up yet.",
     );
     $("retry-btn").hidden = true;
+    loadBoard("result");
     return;
   }
 
@@ -502,7 +624,7 @@ async function sendToSheet() {
     const data = await res.json();
     if (data.status !== "ok")
       throw new Error(data.message || "Unexpected response");
-    setSync("ok", "Your result has been sent to your teacher.");
+    setSync("ok", "Your result has been added to the leaderboard.");
   } catch (error) {
     console.error("Could not send result:", error);
     setSync(
@@ -512,52 +634,164 @@ async function sendToSheet() {
   } finally {
     clearTimeout(timeout);
   }
+  loadBoard("result");
 }
 
 /* ============================================================
-   Leaderboard (stored in this browser only)
+   Results table (all participants, from the Google Sheet)
+   Order: highest score first; same score -> less time first.
    ============================================================ */
-const leaderboardKey = () => `oe_leaderboard:${testFile}`;
+const BOARDS = {
+  modal: { status: "rm-status", wrap: "rm-wrap", body: "rm-body" },
+  result: { status: "lb-status", wrap: "lb-wrap", body: "leaderboard-body" },
+};
 
-function readLeaderboard() {
+function sortResults(rows) {
+  return rows
+    .map((r) => ({
+      ...r,
+      score: Number(r.score) || 0,
+      correct: Number(r.correct) || 0,
+      wrong: Number(r.wrong) || 0,
+      unanswered: Number(r.unanswered) || 0,
+      percentage: Number(r.percentage) || 0,
+      timeSeconds: Number.isFinite(Number(r.timeSeconds))
+        ? Number(r.timeSeconds)
+        : 0,
+      ts: Number(r.ts) || 0,
+    }))
+    .sort(
+      (a, b) => b.score - a.score || a.timeSeconds - b.timeSeconds || a.ts - b.ts,
+    );
+}
+
+// 1 -> "1st", 2 -> "2nd", 3 -> "3rd", 11 -> "11th", 21 -> "21st"
+function ordinal(n) {
+  const r100 = n % 100;
+  if (r100 >= 11 && r100 <= 13) return `${n}th`;
+  return `${n}${{ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th"}`;
+}
+
+// 754 seconds -> "12m 34s"
+const fmtTaken = (s) => `${Math.floor(s / 60)}m ${pad(s % 60)}s`;
+
+async function fetchResults() {
+  if (!sheetReady()) throw new Error("not-configured");
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 20000);
   try {
-    return JSON.parse(localStorage.getItem(leaderboardKey())) || [];
-  } catch (e) {
-    return [];
+    const url = `${CONFIG.sheetUrl}?action=results&test=${encodeURIComponent(examTitle)}`;
+    const res = await fetch(url, { signal: controller.signal, cache: "no-store" });
+    const data = await res.json();
+    if (data.status !== "ok") throw new Error(data.message || "bad-response");
+    return sortResults(Array.isArray(data.results) ? data.results : []);
+  } finally {
+    clearTimeout(timeout);
   }
 }
 
-function saveLocalLeaderboard() {
-  const data = readLeaderboard();
-  data.push({
-    name: result.name,
-    class: result.class,
-    score: result.score,
-    time: result.time,
-  });
-  data.sort((a, b) => b.score - a.score);
+function boardRowHtml(r, i, myId) {
+  const total =
+    Number(r.totalMarks) || originalQuestions.length * CONFIG.correctMark;
+  const mine = Boolean(myId) && r.submissionId === myId;
+  const cls = [i < 3 ? `top${i + 1}` : "", mine ? "me" : ""]
+    .filter(Boolean)
+    .join(" ");
+  return `
+    <tr${cls ? ` class="${cls}"` : ""}>
+      <td>${escapeHtml(r.name)}</td>
+      <td>${escapeHtml(r.class)}</td>
+      <td>${escapeHtml(r.set || "\u2013")}</td>
+      <td>${r.score.toFixed(2)}</td>
+      <td>${total}</td>
+      <td>${r.correct}</td>
+      <td>${r.wrong}</td>
+      <td>${r.unanswered}</td>
+      <td>${r.percentage.toFixed(1)}%</td>
+      <td>${fmtTaken(r.timeSeconds)}</td>
+      <td class="rank">${ordinal(i + 1)}</td>
+    </tr>`;
+}
+
+async function loadBoard(which) {
+  const ids = BOARDS[which];
+  const status = $(ids.status);
+  const wrap = $(ids.wrap);
+  const token = (boardToken[which] = (boardToken[which] || 0) + 1);
+
+  status.textContent = "Loading results\u2026";
+  status.hidden = false;
+  wrap.hidden = true;
+
   try {
-    localStorage.setItem(leaderboardKey(), JSON.stringify(data.slice(0, 10)));
-  } catch (e) {
-    /* storage unavailable: ignore */
+    const rows = await fetchResults();
+    if (token !== boardToken[which]) return;
+    if (which === "modal") {
+      $("results-sub").textContent =
+        `${examTitle} \u2022 ${rows.length} participant${rows.length === 1 ? "" : "s"}`;
+    }
+    if (!rows.length) {
+      status.textContent = "No results yet. Be the first to finish this exam!";
+      return;
+    }
+    const myId = result ? result.submissionId : null;
+    $(ids.body).innerHTML = rows
+      .map((r, i) => boardRowHtml(r, i, myId))
+      .join("");
+    status.hidden = true;
+    wrap.hidden = false;
+  } catch (error) {
+    if (token !== boardToken[which]) return;
+    console.error("Could not load results:", error);
+    status.textContent = !sheetReady()
+      ? "Results are not available: the Google Sheet link has not been set up yet."
+      : "Could not load results. Check your internet connection and press Refresh.";
   }
 }
 
-function renderLeaderboard() {
-  const body = $("leaderboard-body");
-  const data = readLeaderboard().sort((a, b) => b.score - a.score);
-  body.innerHTML = data
-    .map(
-      (s, i) => `
-    <tr>
-      <td class="rank">${i + 1}</td>
-      <td>${escapeHtml(s.name)}</td>
-      <td>${escapeHtml(s.class)}</td>
-      <td>${Number(s.score).toFixed(2)}/${questions.length * CONFIG.correctMark}</td>
-      <td>${escapeHtml(s.time)}</td>
-    </tr>`,
-    )
-    .join("");
+async function copyLink() {
+  const btn = $("copy-link-btn");
+  const label = $("copy-link-label");
+  let ok = false;
+  try {
+    await navigator.clipboard.writeText(CONFIG.shareUrl);
+    ok = true;
+  } catch (e) {
+    // Fallback for browsers that block the clipboard API
+    const t = document.createElement("textarea");
+    t.value = CONFIG.shareUrl;
+    t.setAttribute("readonly", "");
+    t.style.cssText = "position:fixed;top:0;left:0;opacity:0;";
+    document.body.appendChild(t);
+    t.select();
+    try {
+      ok = document.execCommand("copy");
+    } catch (err) {
+      ok = false;
+    }
+    t.remove();
+  }
+  if (ok) {
+    label.textContent = "Copied!";
+    btn.classList.add("copied");
+    setTimeout(() => {
+      label.textContent = "Copy Link";
+      btn.classList.remove("copied");
+    }, 2000);
+  } else {
+    showNotification("Could not copy. Link: " + CONFIG.shareUrl);
+  }
+}
+
+function openResults() {
+  $("results-sub").textContent = examTitle;
+  $("results-modal").hidden = false;
+  $("rm-close").focus();
+  loadBoard("modal");
+}
+
+function closeResults() {
+  $("results-modal").hidden = true;
 }
 
 /* ============================================================

@@ -1,345 +1,405 @@
 {
-  "testTitle": "Admission Preparation - GENERAL KNOWLEDGE - 006",
+  "testTitle": "English - 007",
   "questions": [
     {
-      "question": "বাংলাদেশের কোন জেলাকে ‘দ্বীপের রানি’ বলা হয়?",
-      "options": ["বরগুনা", "ভোলা", "পটুয়াখালী", "চট্টগ্রাম"],
-      "correct": 1
+      "question": "What is the meaning of the phrase 'a Pyrrhic victory'?",
+      "options": [
+        "A victory won at such cost that it is almost a defeat",
+        "A swift and decisive triumph",
+        "A victory achieved through deceit",
+        "A defeat that is later avenged"
+      ],
+      "correct": 0
     },
     {
-      "question": "বাংলাদেশের স্বাধীনতা ঘোষণা বার্তা কিসের মাধ্যমে প্রথম প্রচারিত হয়েছিল?",
-      "options": ["রেডিও", "টেলিফোন", "ওয়্যারলেস (উপাচার)", "টেলিভিশন"],
+      "question": "Identify the figure of speech in: 'That was no small achievement.'",
+      "options": ["Hyperbole", "Paradox", "Litotes", "Climax"],
       "correct": 2
     },
     {
-      "question": "সেন্ট মার্টিন দ্বীপের আয়তন কত প্রায়?",
+      "question": "Choose the correct simple-sentence transformation of: 'As soon as the bell rang, the students left.'",
       "options": [
-        "৮ বর্গকিলোমিটার",
-        "২৫ বর্গকিলোমিটার",
-        "২০ বর্গকিলোমিটার",
-        "১২ বর্গকিলোমিটার"
+        "On the ringing of the bell, the students left.",
+        "The bell ringing, the students left it.",
+        "As the bell rang, the students were leaving.",
+        "Since the bell's ringing, the students left."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which figure of speech joins two contradictory terms in one phrase? — 'Parting is such sweet sorrow.'",
+      "options": ["Paradox", "Oxymoron", "Antithesis", "Irony"],
+      "correct": 1
+    },
+    {
+      "question": "Choose the correct word: The new policy is expected to ___ a radical change in the admission system.",
+      "options": ["affect", "afflict", "effect", "affront"],
+      "correct": 2
+    },
+    {
+      "question": "Eliot's 'The Waste Land' (1922) and Woolf's 'Mrs Dalloway' belong to which literary era?",
+      "options": [
+        "The Victorian Age",
+        "The Romantic Age",
+        "The Augustan Age",
+        "Modernism"
       ],
       "correct": 3
     },
     {
-      "question": "বাংলাদেশের প্রথম কৃত্রিম উপগ্রহের নাম কী?",
+      "question": "Choose the correct passive form of: 'People believe that the manuscript was destroyed in the fire.'",
       "options": [
-        "বাংলাদেশ স্যাটেলাইট-১",
-        "বাংলা-১",
-        "বঙ্গবন্ধু-১",
-        "বঙ্গবন্ধু-১"
+        "The manuscript is believed to be destroyed in the fire.",
+        "The manuscript was believed to have destroyed in the fire.",
+        "The manuscript is believed to have been destroyed in the fire.",
+        "The manuscript is believed having been destroyed in the fire."
       ],
-      "correct": 0
-    },
-    {
-      "question": "বাংলাদেশের জাতীয় সংসদ ভবনের নির্মাণকাজ কত সালে শুরু হয়?",
-      "options": ["১৯৫৯ সালে", "১৯৮২ সালে", "১৯৬১ সালে", "১৯৭১ সালে"],
       "correct": 2
     },
     {
-      "question": "বাংলাদেশের প্রধান সমুদ্রবন্দর কোনটি?",
-      "options": [" মোংলা", "পায়রা", "চট্টগ্রাম", "কক্সবাজার"],
-      "correct": 2
-    },
-    {
-      "question": "বাংলাদেশের প্রথম গভীর সমুদ্রবন্দর কোনটি??",
-      "options": ["চট্টগ্রাম", "মাতারবাড়ী", "পায়রা", "মোংলা"],
+      "question": "In 'The fact that he lied is undeniable,' what is the clause 'that he lied'?",
+      "options": [
+        "An adjective clause modifying 'fact'",
+        "A noun clause in apposition to 'fact'",
+        "An adverb clause of reason",
+        "A noun clause, object of 'lied'"
+      ],
       "correct": 1
     },
     {
-      "question": "বাঙালি জাতির মুক্তির সনদ হিসেবে পরিচিত কোনটি?",
-      "options": ["এগারো দফা", "চৌদ্দ দফা", "একুশ দফা", "ছয় দফা"],
+      "question": "Choose the synonym of 'perfunctory'.",
+      "options": ["Thorough", "Cursory", "Zealous", "Meticulous"],
+      "correct": 1
+    },
+    {
+      "question": "Choose the antonym of 'laconic'.",
+      "options": ["Terse", "Taciturn", "Verbose", "Reserved"],
+      "correct": 2
+    },
+    {
+      "question": "Richardson's 'Pamela' is told through letters. Which type of novel is it?",
+      "options": [
+        "Picaresque novel",
+        "Epistolary novel",
+        "Gothic novel",
+        "Bildungsroman"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Identify the figure of speech in: 'Ask not what your country can do for you; ask what you can do for your country.'",
+      "options": ["Antithesis", "Anaphora", "Epistrophe", "Chiasmus"],
       "correct": 3
     },
     {
-      "question": "বাংলাদেশের জাতীয় পতাকার বর্তমান রূপের নকশাকার কে?",
+      "question": "Choose the antonym of 'equivocal'.",
+      "options": ["Ambiguous", "Vague", "Unmistakable", "Dubious"],
+      "correct": 2
+    },
+    {
+      "question": "Choose the appropriate preposition: The minister remained impervious ___ all criticism.",
+      "options": ["of", "to", "against", "from"],
+      "correct": 1
+    },
+    {
+      "question": "Choose the correct form: It is imperative that every candidate ___ the form before the deadline.",
+      "options": ["submits", "will submit", "has submitted", "submit"],
+      "correct": 3
+    },
+    {
+      "question": "Congreve's 'The Way of the World' belongs to which era and genre?",
       "options": [
-        "কামরুল হাসান",
-        "শিব নারায়ণ দাস",
-        "হামিদুর রহমান",
-        "কাইয়ুম চৌধুরী"
+        "Restoration comedy of manners",
+        "Elizabethan romantic comedy",
+        "Victorian problem play",
+        "Jacobean revenge tragedy"
       ],
       "correct": 0
     },
     {
-      "question": "নোবেল শান্তি পুরস্কার প্রদান করা হয় কোথায়?",
-      "options": ["স্টকহোম", "সুরাবায়া", "ওসলো", "জেনেভা"],
-      "correct": 2
-    },
-    {
-      "question": "আন্তর্জাতিক মুদ্রা তহবিলের (IMF) সদর দপ্তর কোথায়?",
-      "options": ["নিউইয়র্ক", "ওয়াশিংটন ডিসি", "লন্ডন", "জেনেভা"],
-      "correct": 1
-    },
-    {
-      "question": "প্যারিস জলবায়ু চুক্তি গৃহীত হয় কত সালে?",
-      "options": ["২০১৩", "২০১৪", "২০১৫", "২০১৬"],
-      "correct": 2
-    },
-    {
-      "question": "প্রথম বিশ্বযুদ্ধ কবে শুরু হয়?",
-      "options": ["১৯১২", "১৯১৪", "১৯১৬", "১৯১৮"],
-      "correct": 1
-    },
-    {
-      "question": "প্রথম বিশ্বযুদ্ধের প্রত্যক্ষ কারণ কী ছিল?",
+      "question": "Choose the grammatically correct sentence.",
       "options": [
-        "ভার্সাই চুক্তি",
-        "সারায়েভোতে অস্ট্রিয়ার যুবরাজ হত্যাকাণ্ড",
-        "হিটলারের ক্ষমতায় আসা",
-        "পার্ল হারবার আক্রমণ"
+        "Between you and I, the plan is flawed.",
+        "Between you and me, the plan is flawed.",
+        "Between you and myself, the plan is flawed.",
+        "Between yourself and I, the plan is flawed."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Choose the correct passive form of: 'Nobody has ever offered him such a chance.'",
+      "options": [
+        "Such a chance has never been offered him by nobody.",
+        "He has never been offered such a chance.",
+        "He has not never been offered such a chance.",
+        "Such a chance had never been offered to him."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Choose the correct English translation of: “সে না আসা পর্যন্ত আমি অপেক্ষা করব।”",
+      "options": [
+        "I will wait until he will come.",
+        "I will wait until he comes.",
+        "I would wait until he came.",
+        "I will be waiting until he has been coming."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Which rhyme scheme belongs to the Shakespearean (English) sonnet?",
+      "options": [
+        "ababcdcdefefgg",
+        "abbaabbacdecde",
+        "aabbccddeeffgg",
+        "abababcdcdcdee"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which group of poets is famed for the 'conceit' that links strikingly dissimilar ideas, as in Donne and Marvell?",
+      "options": [
+        "The Cavalier poets",
+        "The Metaphysical poets",
+        "The Pre-Raphaelites",
+        "The Graveyard poets"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Choose the correct English translation of: “আমি তোমার জায়গায় থাকলে কাজটা করতাম না।”",
+      "options": [
+        "If I was in your place, I will not do it.",
+        "If I am in your place, I would not do it.",
+        "Were I in your place, I did not do it.",
+        "If I were in your place, I would not do it."
       ],
       "correct": 3
     },
     {
-      "question": "প্রথম বিশ্বযুদ্ধের সমাপ্তিতে কোন চুক্তি স্বাক্ষরিত হয়?",
+      "question": "Pope, Swift and Addison are chiefly associated with which age?",
       "options": [
-        "ভার্সাই চুক্তি",
-        "জেনেভা চুক্তি",
-        "প্যারিস চুক্তি",
-        "বার্লিন চুক্তি"
+        "The Augustan (Neoclassical) Age",
+        "The Age of Sensibility",
+        "The Restoration Age",
+        "The Romantic Age"
       ],
       "correct": 0
     },
     {
-      "question": "ভার্সাই চুক্তি স্বাক্ষরিত হয় কোন সালে?",
-      "options": ["১৯১৮", "১৯১৯", "১৯২০", "১৯২১"],
-      "correct": 1
-    },
-    {
-      "question": "প্রথম বিশ্বযুদ্ধের অবসান হয় কোন তারিখে?",
+      "question": "Choose the correct form: I wish I ___ the warning signs when they first appeared.",
       "options": [
-        "১১ নভেম্বর ১৯১৮",
-        "২৮ জুলাই ১৯১৯",
-        "১ সেপ্টেম্বর ১৯১৮",
-        "৬ আগস্ট ১৯২০"
+        "had noticed",
+        "noticed",
+        "would have noticed",
+        "have noticed"
       ],
       "correct": 0
     },
     {
-      "question": "প্রথম বিশ্বযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট কে ছিলেন?",
+      "question": "Milton's 'Lycidas' mourns a friend's death within a pastoral convention. It is best classified as:",
       "options": [
-        "ফ্রাঙ্কলিন রুজভেল্ট",
-        "হ্যারি ট্রুম্যান",
-        "উড্রো উইলসন",
-        "আইজেনহাওয়ার"
+        "A pastoral elegy",
+        "A mock-heroic poem",
+        "A dramatic monologue",
+        "A Pindaric ode"
       ],
-      "correct": 2
-    },
-    {
-      "question": "অস্ট্রিয়ার যুবরাজ ফ্রানজ ফার্দিনান্দ কোথায় নিহত হন?",
-      "options": ["সারায়েভো", "বার্লিন", "প্যারিস", "অস্ট্রিয়া"],
       "correct": 0
     },
     {
-      "question": "প্রথম বিশ্বযুদ্ধের সময়কাল কত?",
-      "options": ["১৯১০-১৯১৪", "১৯১৫-১৯১৯", "১৯১৪-১৯১৮", "১৯১৮-১৯২২"],
-      "correct": 2
-    },
-    {
-      "question": "ভার্সাই চুক্তি কোন দেশে স্বাক্ষরিত হয়?",
-      "options": ["ইংল্যান্ড", "আমেরিকা", "জার্মানি", "ফ্রান্স"],
+      "question": "In 'The sun having set, we returned home,' what is 'The sun having set'?",
+      "options": [
+        "A participial phrase modifying 'we'",
+        "A gerund phrase",
+        "An adverb clause",
+        "An absolute phrase"
+      ],
       "correct": 3
     },
     {
-      "question": "প্রথম বিশ্বযুদ্ধের অন্যতম প্রধান কারণ ছিল—",
-      "options": [
-        "উপনিবেশ দখলের দ্বন্দ্ব",
-        "হিটলারের নাৎসিবাদ",
-        "পার্ল হারবার আক্রমণ",
-        "জাতিপুঞ্জ এর ব্যর্থতা"
-      ],
+      "question": "Identify the figure of speech in: 'All hands on deck!'",
+      "options": ["Synecdoche", "Metonymy", "Hyperbole", "Personification"],
       "correct": 0
     },
     {
-      "question": "প্রথম বিশ্বযুদ্ধে জার্মানির পক্ষে যুদ্ধ করেছিল কোন জোট?",
-      "options": ["মিত্রশক্তি", "কেন্দ্রীয় শক্তি", "অক্ষশক্তি", "ন্যাটো"],
+      "question": "Complete the sentence: Hardly had the lecturer begun speaking ___ the power failed.",
+      "options": ["than", "when", "then", "while"],
       "correct": 1
     },
     {
-      "question": "প্রথম বিশ্বযুদ্ধের অন্যতম দূরবর্তী কারণ ছিল—",
+      "question": "Browning's 'My Last Duchess' is best described as which form?",
       "options": [
-        "জাতীয়তাবাদ ও সাম্রাজ্যবাদ",
-        "পার্ল হারবার",
-        "হিটলারের উত্থান",
-        "জাপানের সম্প্রসারণ"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "প্রথম বিশ্বযুদ্ধের সময় কোন দেশ নিরপেক্ষ থাকার চেষ্টা করেছিল কিন্তু পরে যোগ দেয়?",
-      "options": ["আমেরিকা", "জাপান", "ইতালি", "তুরস্ক"],
-      "correct": 0
-    },
-    {
-      "question": "শিল্পবিপ্লব শুরু হয় প্রথম কোন দেশে?",
-      "options": ["যুক্তরাষ্ট্র", "জার্মানি", "যুক্তরাজ্য", "ফ্রান্স"],
-      "correct": 2
-    },
-    {
-      "question": "বাংলাদেশ-মিয়ানমার সমুদ্রসীমা বিরোধ নিষ্পত্তি হয় কোন সালে?",
-      "options": ["২০১০", "২০১২", "২০১৪", "২০১৬"],
-      "correct": 1
-    },
-    {
-      "question": "‘মুক্তদ্বার নীতি’ (Open Door Policy) কোন দেশের সাথে সংশ্লিষ্ট?",
-      "options": ["চীন", "জাপান", "রশিয়া", "যুক্তরাজ্য"],
-      "correct": 0
-    },
-    {
-      "question": "দ্বিতীয় বিশ্বযুদ্ধ কবে শুরু হয়?",
-      "options": [
-        "১ সেপ্টেম্বর ১৯৩৮",
-        "১ সেপ্টেম্বর ১৯৩৯",
-        "৭ ডিসেম্বর ১৯৪১",
-        "৬ জুন ১৯৪৪"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "দ্বিতীয় বিশ্বযুদ্ধের প্রত্যক্ষ কারণ কী ছিল?",
-      "options": [
-        "সারায়েভো হত্যাকাণ্ড",
-        "জার্মানির পোল্যান্ড আক্রমণ",
-        "ভার্সাই চুক্তি স্বাক্ষর",
-        "লীগ অব নেশনসের গঠন"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "হিটলার সোভিয়েত ইউনিয়ন আক্রমণের পরিকল্পনার নাম কী ছিল?",
-      "options": [
-        "অপারেশন বারবারোসা",
-        "অপারেশন ওভারলর্ড",
-        "অপারেশন সি লায়ন",
-        "অপারেশন টর্চ"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "দ্বিতীয় বিশ্বযুদ্ধে অক্ষশক্তির প্রধান দেশগুলো কী ছিল?",
-      "options": [
-        "জার্মানি, ইতালি, জাপান",
-        "ব্রিটেন, ফ্রান্স, আমেরিকা",
-        "ব্রিটেন, ফ্রান্স, আমেরিকা",
-        "জার্মানি, রাশিয়া, ইতালি"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময়কাল কত?",
-      "options": ["১৯১৪-১৯১৮", "১৯৩৯-১৯৪৫", "১৯৪১-১৯৪৫", "১৯৪৫-১৯৫০"],
-      "correct": 1
-    },
-    {
-      "question": "দ্বিতীয় বিশ্বযুদ্ধে মিত্রশক্তির প্রধান দেশগুলো কী ছিল? ",
-      "options": [
-        "জাপান, চীন, ইতালি",
-        "জার্মানি, ইতালি, জাপান",
-        "ব্রিটেন, আমেরিকা, সোভিয়েত ইউনিয়ন",
-        "ফ্রান্স, জার্মানি, রাশিয়া"
+        "A soliloquy addressed to oneself",
+        "A ballad",
+        "A dramatic monologue",
+        "An epistle"
       ],
       "correct": 2
     },
     {
-      "question": "জাপান পার্ল হারবার আক্রমণ করে কোন তারিখে?",
+      "question": "In 'Having been betrayed by his closest ally, the king trusted no one,' what is 'Having been betrayed by his closest ally'?",
       "options": [
-        "৭ ডিসেম্বর ১৯৪১",
-        "৬ আগস্ট ১৯৪৫",
-        "১ সেপ্টেম্বর ১৯৩৯",
-        "৬ জুন ১৯৪৪"
+        "A perfect passive participial phrase modifying 'king'",
+        "A gerund phrase as subject",
+        "An absolute phrase",
+        "An infinitive phrase of purpose"
       ],
       "correct": 0
     },
     {
-      "question": "পার্ল হারবার কোথায় অবস্থিত?",
-      "options": ["রাশিয়া", "হাওয়াই দ্বীপ", "ফ্রান্স", "জার্মানি"],
-      "correct": 1
+      "question": "Identify the figure of speech in: 'The sky wept as the soldier was laid to rest.'",
+      "options": ["Pathetic fallacy", "Simile", "Metonymy", "Zeugma"],
+      "correct": 0
     },
     {
-      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট কে ছিলেন (মূল সময়)?",
-      "options": [
-        "উড্রো উইলসন",
-        "ফ্রাঙ্কলিন ডি. রুজভেল্ট",
-        "হ্যারি ট্রুম্যান",
-        "আইজেনহাওয়ার"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "বাংলাদেশ প্রথম টেস্ট ক্রিকেট খেলে কোন দলের বিপক্ষে?",
-      "options": ["শ্রিলঙ্কা", "ভারত", "পাকিস্তান", "ইংল্যান্ড"],
-      "correct": 1
-    },
-    {
-      "question": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি?",
-      "options": ["সন্দ্বীপ", "কুতুবদিয়া", "সেন্ট মার্টিন", "নিঝুম দ্বীপ"],
+      "question": "What is the sentence type of 'Although the experiment failed, the scientist remained hopeful, and she began a new trial.'?",
+      "options": ["Complex", "Compound", "Compound-complex", "Simple"],
       "correct": 2
     },
     {
-      "question": "‘আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি’ গানটির সুরকার কে?",
+      "question": "Compared with Montaigne's essays, Bacon's essays are chiefly:",
       "options": [
-        "আব্দুল লতিফ",
-        "আলতাফ মাহমুদ",
-        "খান আতাউর রহমান",
-        "সত্যেন সেন"
+        "Personal, digressive and conversational",
+        "Narrative and descriptive",
+        "Satirical and polemical",
+        "Aphoristic, compact and impersonal"
       ],
-      "correct": 1
-    },
-    {
-      "question": "বাংলাদেশের প্রথম গ্যাসক্ষেত্র কোনটি আবিষ্কৃত হয়?",
-      "options": ["তিতাস", "হরিপুর", "রশিদপুর", "বাখরাবাদ"],
-      "correct": 1
-    },
-    {
-      "question": "ভূমধ্যসাগর ও লোহিত সাগরকে সংযোগকারী খালের নাম কী??",
-      "options": ["পানামা খাল", "সুয়েজ খাল", "কিল খাল", "ইরি খাল"],
-      "correct": 1
-    },
-    {
-      "question": "গ্রিনিচ মান সময় (GMT) অপেক্ষা বাংলাদেশের সময় কত ঘণ্টা এগিয়ে?",
-      "options": ["৫ ঘণ্টা", "৫ ঘণ্টা ৩০ মিনিট", "৬ ঘণ্টা", "৬ ঘণ্টা ৩০ মিনিট"],
-      "correct": 1
-    },
-    {
-      "question": "দক্ষিণ আমেরিকার দীর্ঘতম পর্বতমালা কোনটি?",
-      "options": ["রকি", " আটলাস", "আল্পস", "আন্দিজ"],
       "correct": 3
     },
     {
-      "question": "আসিয়ানের সদর দপ্তর কোথায়?",
-      "options": ["ব্যাংকক", "সিঙ্গাপুর", "জাকার্তা", "কুয়ালালামপুর"],
+      "question": "What is the meaning of the phrase 'Achilles' heel'?",
+      "options": [
+        "A hidden strength",
+        "A point of vulnerability",
+        "A fatal injury",
+        "A source of pride"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Choose the synonym of 'obsequious'.",
+      "options": ["Servile", "Defiant", "Courageous", "Reticent"],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct form: By the time the rescue team arrived, the climbers ___ in the snow for nearly nine hours.",
+      "options": [
+        "had trapped",
+        "were trapped",
+        "had been trapped",
+        "have been trapped"
+      ],
       "correct": 2
     },
     {
-      "question": "পৃথিবীর ছাদ বলা হয় কোন মালভূমিকে?",
+      "question": "Which sentence contains a dangling modifier?",
       "options": [
-        "পামির মালভূমি",
-        "তিব্বত মালভূমি",
-        "আনাতোলিয়া মালভূমি",
-        "কলোরাডো মালভূমি"
+        "Walking down the lane, a snake startled me.",
+        "Walking down the lane, I was startled by a snake.",
+        "While I was walking down the lane, a snake startled me.",
+        "Having walked down the lane, I was startled by a snake."
       ],
       "correct": 0
     },
     {
-      "question": "ফিফা বিশ্বকাপ ফুটবলের প্রথম আসর অনুষ্ঠিত হয় কোথায়?",
-      "options": ["উরুগুয়েতে", "ব্রাজিল", "ব্রিটেন", "আর্জেনটিনা"],
-      "correct": 0
-    },
-    {
-      "question": "অলিম্পিক গেমসের জন্মস্থান হিসেবে পরিচিত কোন দেশ?",
-      "options": ["ইতালি", "গ্রিস", "জার্মানি", "ফ্রান্স"],
+      "question": "Choose the correct indirect speech: He exclaimed, \"What a beautiful sight it is!\"",
+      "options": [
+        "He exclaimed that what a beautiful sight it was.",
+        "He exclaimed with joy that it was a very beautiful sight.",
+        "He exclaimed with joy that it is a beautiful sight.",
+        "He asked what a beautiful sight it was."
+      ],
       "correct": 1
     },
     {
-      "question": "বাংলাদেশ কত সালে প্রথম আইসিসি ক্রিকেট বিশ্বকাপে অংশগ্রহণ করে?",
-      "options": ["১৯৯২", "১৯৯৬", "১৯৯৯", "২০০৩"],
+      "question": "Identify the figure of speech in: 'The pen is mightier than the sword.'",
+      "options": ["Synecdoche", "Personification", "Metaphor", "Metonymy"],
+      "correct": 3
+    },
+    {
+      "question": "'Lyrical Ballads' (1798) is conventionally taken to mark the beginning of which period?",
+      "options": [
+        "The Augustan Age",
+        "The Victorian Age",
+        "The Romantic Age",
+        "The Modernist Age"
+      ],
       "correct": 2
     },
     {
-      "question": "ফিফার সদর দপ্তর কোথায়?",
-      "options": ["লন্ডন", "প্যারিস", "মাদ্রিদ", "জুরিখ"],
+      "question": "Identify the figure of speech in: 'She lost her keys and her temper.'",
+      "options": ["Pun", "Hendiadys", "Zeugma", "Anaphora"],
+      "correct": 2
+    },
+    {
+      "question": "Choose the correct Bangla translation of: 'A little learning is a dangerous thing.'",
+      "options": [
+        "অল্প বিদ্যা ভয়ংকরী।",
+        "বিদ্যা অর্জনে কোনো ভয় নেই।",
+        "অধিক বিদ্যা ক্ষতিকর।",
+        "বিদ্যা ছাড়া জীবন ভয়ের।"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct form: If she ___ the scholarship last year, she would be studying in Tokyo now.",
+      "options": ["would have won", "won", "has won", "had won"],
       "correct": 3
+    },
+    {
+      "question": "Identify the figure of speech in: 'She spent a sleepless night.'",
+      "options": [
+        "Oxymoron",
+        "Hyperbole",
+        "Pathetic fallacy",
+        "Transferred epithet"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Choose the correct form: The captain, together with his teammates, ___ been honoured by the president.",
+      "options": ["have", "were", "are", "has"],
+      "correct": 3
+    },
+    {
+      "question": "Which sentence maintains correct parallel structure?",
+      "options": [
+        "She enjoys hiking, to swim, and riding bicycles.",
+        "She enjoys hiking, swimming, and to ride bicycles.",
+        "She enjoys hiking, swimming, and riding bicycles.",
+        "She enjoys to hike, swimming, and bicycle riding."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Pope's 'The Rape of the Lock' treats a trivial subject in the grand manner of classical epic. Which genre is it?",
+      "options": ["Pastoral elegy", "Epic", "Satirical ode", "Mock-epic"],
+      "correct": 3
+    },
+    {
+      "question": "What is the meaning of the idiom 'to cut the Gordian knot'?",
+      "options": [
+        "To make a problem more tangled",
+        "To end a long friendship abruptly",
+        "To avoid a difficulty altogether",
+        "To solve a complex problem by a bold, decisive stroke"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Choose the appropriate preposition: The two theories are fundamentally incompatible ___ each other.",
+      "options": ["to", "from", "with", "by"],
+      "correct": 2
+    },
+    {
+      "question": "Choose the correct English translation of: “যদি সে সময়মতো পৌঁছাত, তাহলে ট্রেনটা ধরতে পারত।”",
+      "options": [
+        "If he arrives on time, he could catch the train.",
+        "If he would have arrived on time, he could catch the train.",
+        "If he had arrived on time, he could have caught the train.",
+        "Had he arrive on time, he would catch the train."
+      ],
+      "correct": 2
     }
   ]
 }
