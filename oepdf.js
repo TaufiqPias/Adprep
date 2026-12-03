@@ -10,14 +10,17 @@
   // A4 at 96 dpi
   const PAGE_W = 794;
   const PAGE_H = 1123;
-  const PAD_X = 30;
-  const PAD_TOP = 26;
-  const PAD_BOTTOM = 38; // room for footer
-  const COL_GAP = 18;
+  const PAD_X = 24;
+  const PAD_TOP = 20;
+  const PAD_BOTTOM = 30; // room for footer
+  const COL_GAP = 16;
   const COL_W = Math.floor((PAGE_W - PAD_X * 2 - COL_GAP) / 2);
-  const SHORT_OPTION = 16; // options this short or shorter go in a 2x2 grid
+  const SHORT_OPTION = 22; // options this short or shorter go in a 2x2 grid
   const FONT =
     "'AdorshoLipi','Segoe UI','Nirmala UI','Noto Sans Bengali',system-ui,Arial,sans-serif";
+
+  const MAX_PAGES = 2; // the font shrinks automatically until everything fits
+  let logoSrc = "Logo.svg";
 
   const safe = (s) =>
     String(s)
@@ -25,8 +28,34 @@
       .replace(/\s+/g, " ")
       .trim();
 
+  // Rasterise Logo.svg to a high-resolution PNG data URL
+  async function loadLogoPng() {
+    try {
+      let svg = await (await fetch("Logo.svg")).text();
+      svg = svg.replace(/<svg\b([^>]*)>/, (m, attrs) => {
+        attrs = attrs.replace(/\s(width|height)="[^"]*"/g, "");
+        return `<svg${attrs} width="904" height="139">`;
+      });
+      const url =
+        "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      const img = new Image();
+      await new Promise((res, rej) => {
+        img.onload = res;
+        img.onerror = rej;
+        img.src = url;
+      });
+      const canvas = document.createElement("canvas");
+      canvas.width = 1808;
+      canvas.height = 278;
+      canvas.getContext("2d").drawImage(img, 0, 0, 1808, 278);
+      return canvas.toDataURL("image/png");
+    } catch (e) {
+      return "Logo.svg";
+    }
+  }
+
   /* ---------- one question block ---------- */
-  function questionHtml(q, i) {
+  function questionHtml(q, i, fs) {
     const picked = userAnswers[i];
     const short = q.options.every((o) => [...String(o)].length <= SHORT_OPTION);
 
@@ -34,66 +63,66 @@
       .map((text, j) => {
         const isCorrect = j === q.correct;
         const isWrong = j === picked && !isCorrect;
-        let bg = "#fff";
-        let border = "#ddd5c3";
+        let bg = "transparent";
         let mark = "";
         if (isCorrect) {
           bg = "#d9f2df";
-          border = "#28a745";
-          mark = `<b style="color:#1c6b34;margin-left:4px;">&#10003;</b>`;
+          mark = `<b style="color:#1c6b34;margin-left:3px;">&#10003;</b>`;
         } else if (isWrong) {
           bg = "#fbdcdf";
-          border = "#dc3545";
-          mark = `<b style="color:#9b1c28;margin-left:4px;">&#10007;</b>`;
+          mark = `<b style="color:#9b1c28;margin-left:3px;">&#10007;</b>`;
         }
-        return `<div style="display:flex;align-items:flex-start;padding:2px 6px;border:1px solid ${border};background:${bg};border-radius:4px;">
-          <b style="flex:none;width:16px;">${String.fromCharCode(65 + j)}.</b>
-          <span style="flex:1;min-width:0;word-break:break-word;">${escapeHtml(text)}</span>${mark}
+        return `<div style="display:flex;align-items:flex-start;padding:0 4px;background:${bg};border-radius:3px;">
+          <b style="flex:none;width:15px;">${String.fromCharCode(65 + j)}.</b>
+          <span style="flex:1;min-width:0;word-break:break-word;">${richHtml(text, true)}</span>${mark}
         </div>`;
       })
       .join("");
 
     const layout = short
-      ? "display:grid;grid-template-columns:1fr 1fr;gap:3px 5px;"
-      : "display:flex;flex-direction:column;gap:3px;";
+      ? "display:grid;grid-template-columns:1fr 1fr;gap:0 4px;"
+      : "display:flex;flex-direction:column;gap:0;";
 
-    return `<div style="width:${COL_W}px;box-sizing:border-box;padding:0 0 7px;margin:0 0 7px;border-bottom:1px dashed #e0d8c6;font-family:${FONT};font-size:11.5px;line-height:1.35;color:#1e3b2f;">
-      <div style="font-weight:700;font-size:12px;margin-bottom:4px;word-break:break-word;">${i + 1}. ${escapeHtml(q.question)}</div>
+    return `<div style="width:${COL_W}px;box-sizing:border-box;padding:0;margin:0 0 5px;font-family:${FONT};font-size:${fs}px;line-height:1.25;color:#1e3b2f;">
+      <div style="font-weight:700;font-size:${(fs + 0.5).toFixed(2)}px;margin-bottom:1px;word-break:break-word;">${i + 1}. ${richHtml(q.question, true)}</div>
       <div style="${layout}">${opts}</div>
     </div>`;
   }
 
   function headerHtml() {
-    return `<div style="width:${PAGE_W - PAD_X * 2}px;box-sizing:border-box;border-bottom:3px solid #1e3b2f;padding-bottom:7px;margin-bottom:10px;font-family:${FONT};">
-      <div style="font-size:18px;font-weight:700;color:#1e3b2f;">${escapeHtml(examTitle)}</div>
-      <div style="margin-top:3px;font-size:11.5px;color:#4a5640;">
-        <b>${escapeHtml(result.name)}</b> &bull; ${escapeHtml(result.class)} &bull; Set ${escapeHtml(result.set)} &bull;
-        Score <b>${result.score.toFixed(2)}/${result.totalMarks}</b> (${result.percentage.toFixed(1)}%) &bull;
-        Correct ${result.correct} &bull; Wrong ${result.wrong} &bull; Unanswered ${result.unanswered}
+    return `<div style="width:${PAGE_W - PAD_X * 2}px;box-sizing:border-box;border-bottom:3px solid #1e3b2f;padding-bottom:5px;margin-bottom:8px;font-family:${FONT};display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:10;">
+      <div style="min-width:0;">
+        <div style="font-size:17px;font-weight:700;color:#1e3b2f;">${escapeHtml(examTitle)}</div>
+        <div style="margin-top:2px;font-size:11px;color:#4a5640;">
+          <b>${escapeHtml(result.name)}</b> &bull; ${escapeHtml(result.class)} &bull; Set ${escapeHtml(result.set)} &bull;
+          Score <b>${result.score.toFixed(2)}/${result.totalMarks}</b> (${result.percentage.toFixed(1)}%)
+        </div>
+        <div style="margin-top:2px;font-size:11px;color:#4a5640;">
+          Correct ${result.correct} &bull; Wrong ${result.wrong} &bull; Unanswered ${result.unanswered}
+        </div>
       </div>
-      <div style="margin-top:3px;font-size:10.5px;color:#5d6a4f;">
-        <b style="color:#1c6b34;">&#10003; green</b> = correct answer &nbsp;
-        <b style="color:#9b1c28;">&#10007; red</b> = your wrong answer
+      <div style="flex:none;position:relative;z-index:10;display:flex;align-items:center;background:#14281f;border-bottom:2px solid #c8b48a;border-radius:9px;padding:4px 12px;">
+        <img src="${logoSrc}" alt="" style="display:block;width:185px;height:28px;" />
       </div>
     </div>`;
   }
 
   /* ---------- measure, then pack into columns and pages ---------- */
-  function paginate(stage) {
+  function paginate(stage, fs) {
     const probe = document.createElement("div");
     probe.style.cssText = `position:absolute;top:0;left:0;width:${COL_W}px;`;
     stage.appendChild(probe);
     const blocks = questions.map((q, i) => {
-      const html = questionHtml(q, i);
+      const html = questionHtml(q, i, fs);
       probe.innerHTML = html;
-      return { html, h: probe.firstElementChild.getBoundingClientRect().height + 7 };
+      return { html, h: probe.firstElementChild.getBoundingClientRect().height + 5 };
     });
 
     const header = document.createElement("div");
     header.style.cssText = "position:absolute;top:0;left:0;";
     header.innerHTML = headerHtml();
     stage.appendChild(header);
-    const headerH = header.firstElementChild.getBoundingClientRect().height + 10;
+    const headerH = header.firstElementChild.getBoundingClientRect().height + 8;
     stage.removeChild(header);
     stage.removeChild(probe);
 
@@ -182,7 +211,24 @@
       } catch (e) {
         /* fall back to the system font */
       }
-      const pages = paginate(stage);
+      // Load the logo and turn it into a sharp PNG (html2canvas draws SVGs unreliably)
+      logoSrc = await loadLogoPng();
+      // Draw every question once so the math fonts start loading, then wait for them
+      stage.innerHTML = `<div style="width:${COL_W}px;">${questions.map((q, i) => questionHtml(q, i, 11)).join("")}</div>`;
+      await new Promise((r) => requestAnimationFrame(() => r()));
+      try {
+        await document.fonts.ready;
+      } catch (e) {
+        /* carry on */
+      }
+      stage.innerHTML = "";
+      // Shrink the text a little at a time until everything fits on 2 pages
+      let fs = 11.5;
+      let pages = paginate(stage, fs);
+      while (pages.length > MAX_PAGES && fs > 7) {
+        fs -= 0.25;
+        pages = paginate(stage, fs);
+      }
       const pdf = new jsPDF({
         unit: "mm",
         format: "a4",
@@ -197,6 +243,11 @@
         const el = pageElement(pages[i], i, pages.length);
         stage.innerHTML = "";
         stage.appendChild(el);
+        await Promise.all(
+          [...el.querySelectorAll("img")].map((im) =>
+            im.complete ? null : new Promise((r) => { im.onload = im.onerror = r; }),
+          ),
+        );
         const canvas = await html2canvas(el, {
           scale: 2,
           backgroundColor: "#ffffff",
