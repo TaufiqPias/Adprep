@@ -7,6 +7,10 @@
   const btn = document.getElementById("pdf-btn");
   if (!btn) return;
 
+  // Questions/options are already HTML, so use them as-is if no richHtml() helper exists
+  const rich =
+    typeof richHtml === "function" ? richHtml : (s) => String(s);
+
   // A4 at 96 dpi
   const PAGE_W = 794;
   const PAGE_H = 1123;
@@ -74,7 +78,7 @@
         }
         return `<div style="display:flex;align-items:flex-start;padding:0 4px;background:${bg};border-radius:3px;">
           <b style="flex:none;width:15px;">${String.fromCharCode(65 + j)}.</b>
-          <span style="flex:1;min-width:0;word-break:break-word;">${richHtml(text, true)}</span>${mark}
+          <span style="flex:1;min-width:0;word-break:break-word;">${rich(text, true)}</span>${mark}
         </div>`;
       })
       .join("");
@@ -84,7 +88,7 @@
       : "display:flex;flex-direction:column;gap:0;";
 
     return `<div style="width:${COL_W}px;box-sizing:border-box;padding:0;margin:0 0 5px;font-family:${FONT};font-size:${fs}px;line-height:1.25;color:#1e3b2f;">
-      <div style="font-weight:700;font-size:${(fs + 0.5).toFixed(2)}px;margin-bottom:1px;word-break:break-word;">${i + 1}. ${richHtml(q.question, true)}</div>
+      <div style="font-weight:700;font-size:${(fs + 0.5).toFixed(2)}px;margin-bottom:1px;word-break:break-word;">${i + 1}. ${rich(q.question, true)}</div>
       <div style="${layout}">${opts}</div>
     </div>`;
   }

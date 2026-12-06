@@ -43,11 +43,12 @@
       <section class="challenge" aria-label="Open challenge">
         <i class="fas fa-trophy" aria-hidden="true"></i>
         <p>
-          These Exams are open for all. <strong>Challenge anyone to beat your
-          score.</strong>
+          These Exams are open for all.
+          <strong>Challenge anyone to beat your score.</strong>
         </p>
         <button type="button" class="btn-copy" id="copy-link-btn">
-          <i class="fas fa-link"></i> <span id="copy-link-label">Copy Link</span>
+          <i class="fas fa-link"></i>
+          <span id="copy-link-label">Copy Link</span>
         </button>
       </section>
 
@@ -68,14 +69,19 @@
             The exam submits automatically when time runs out.
           </li>
           <li>
-            You are given one of four sets
-            (<strong>A, B, C or D</strong>) <strong>at random</strong>. All sets
-            have the same questions in a different order.
+            You are given one of <strong>50 sets</strong> (Rose, Tulip, Lily and
+            so on) <strong>at random</strong>. All sets have the same questions
+            in a different order.
           </li>
           <li>
             You cannot change an answer once you select it. Press
             <strong>Skip</strong> to move on, and use the question numbers at
             the bottom to return to any skipped question.
+          </li>
+          <li class="pdf-note">
+            <i class="fas fa-file-pdf"></i>
+            <strong>Download the PDF to get the correct answers.</strong>
+            Answers are not shown during the exam.
           </li>
         </ul>
       </section>
@@ -111,12 +117,7 @@
           <button type="submit" class="btn-start" id="start-btn" disabled>
             <i class="fas fa-play"></i> Start Exam
           </button>
-          <button
-            type="button"
-            class="btn-results"
-            id="results-btn"
-            disabled
-          >
+          <button type="button" class="btn-results" id="results-btn" disabled>
             <i class="fas fa-ranking-star"></i> Check Results
           </button>
         </div>
@@ -209,7 +210,9 @@
         </div>
         <div class="summary-item">
           <span>Class / set:</span
-          ><span><span id="res-class"></span> &bull; <span id="res-set"></span></span>
+          ><span
+            ><span id="res-class"></span> &bull; <span id="res-set"></span
+          ></span>
         </div>
         <div class="summary-item">
           <span>Total questions:</span><span id="total-questions">50</span>
@@ -265,7 +268,7 @@
 
       <div class="result-actions">
         <button type="button" class="btn-pdf" id="pdf-btn">
-          <i class="fas fa-file-pdf"></i> Download questions &amp; answers (PDF)
+          <i class="fas fa-file-pdf"></i> Download Q &amp; A (PDF)
         </button>
         <button type="button" class="btn-home" id="home-btn">
           <i class="fas fa-home"></i> Back to home

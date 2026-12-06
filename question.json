@@ -1,404 +1,369 @@
 {
-  "testTitle": "English - 007",
+  "testTitle": "GENERAL KNOWLEDGE - 008",
   "questions": [
     {
-      "question": "What is the meaning of the phrase 'a Pyrrhic victory'?",
-      "options": [
-        "A victory won at such cost that it is almost a defeat",
-        "A swift and decisive triumph",
-        "A victory achieved through deceit",
-        "A defeat that is later avenged"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Identify the figure of speech in: 'That was no small achievement.'",
-      "options": ["Hyperbole", "Paradox", "Litotes", "Climax"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct simple-sentence transformation of: 'As soon as the bell rang, the students left.'",
-      "options": [
-        "On the ringing of the bell, the students left.",
-        "The bell ringing, the students left it.",
-        "As the bell rang, the students were leaving.",
-        "Since the bell's ringing, the students left."
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Which figure of speech joins two contradictory terms in one phrase? — 'Parting is such sweet sorrow.'",
-      "options": ["Paradox", "Oxymoron", "Antithesis", "Irony"],
-      "correct": 1
-    },
-    {
-      "question": "Choose the correct word: The new policy is expected to ___ a radical change in the admission system.",
-      "options": ["affect", "afflict", "effect", "affront"],
-      "correct": 2
-    },
-    {
-      "question": "Eliot's 'The Waste Land' (1922) and Woolf's 'Mrs Dalloway' belong to which literary era?",
-      "options": [
-        "The Victorian Age",
-        "The Romantic Age",
-        "The Augustan Age",
-        "Modernism"
-      ],
+      "question": "বাংলাদেশের জাতীয় ফুল কোনটি?",
+      "options": ["কৃষ্ণচূড়া", "গোলাপ", "রজনীগন্ধা", "শাপলা"],
       "correct": 3
     },
     {
-      "question": "Choose the correct passive form of: 'People believe that the manuscript was destroyed in the fire.'",
+      "question": "বাংলাদেশের জাতীয় ফল কোনটি?",
+      "options": ["কাঁঠাল", "লিচু", "আম", "কলা"],
+      "correct": 0
+    },
+    {
+      "question": "বাংলাদেশের জাতীয় পশু কোনটি?",
+      "options": ["চিতা বাঘ", "হাতি", "রয়েল বেঙ্গল টাইগার", "বাংলা ভাল্লুক"],
+      "correct": 2
+    },
+    {
+      "question": "বাংলাদেশের জাতীয় পাখি কোনটি?",
+      "options": ["দোয়েল", "শালিক", "কোকিল", "ময়না"],
+      "correct": 0
+    },
+    {
+      "question": "বাংলাদেশের জাতীয় মাছ কোনটি?",
+      "options": ["পাঙ্গাস", "কই", "ইলিশ", "রুই"],
+      "correct": 2
+    },
+    {
+      "question": "বাংলাদেশের জাতীয় সংগীত ‘আমার সোনার বাংলা’ কে রচনা করেন?",
       "options": [
-        "The manuscript is believed to be destroyed in the fire.",
-        "The manuscript was believed to have destroyed in the fire.",
-        "The manuscript is believed to have been destroyed in the fire.",
-        "The manuscript is believed having been destroyed in the fire."
+        "কাজী নজরুল ইসলাম",
+        "দ্বিজেন্দ্রলাল রায়",
+        "রবীন্দ্রনাথ ঠাকুর",
+        "জসীমউদ্‌দীন"
       ],
       "correct": 2
     },
     {
-      "question": "In 'The fact that he lied is undeniable,' what is the clause 'that he lied'?",
+      "question": "বাংলাদেশের সংবিধান গৃহীত হয় কত তারিখে?",
       "options": [
-        "An adjective clause modifying 'fact'",
-        "A noun clause in apposition to 'fact'",
-        "An adverb clause of reason",
-        "A noun clause, object of 'lied'"
+        "১৬ ডিসেম্বর ১৯৭১",
+        "১৬ ডিসেম্বর ১৯৭২",
+        "২৬ মার্চ ১৯৭২",
+        "৪ নভেম্বর ১৯৭২"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "বাংলাদেশের সংবিধানে মোট অনুচ্ছেদ কয়টি?",
+      "options": ["১৫৩", "১৫৮", "১৪৩", "১৬৩"],
+      "correct": 0
+    },
+    {
+      "question": "বাংলাদেশ কত সালে জাতিসংঘের সদস্যপদ লাভ করে?",
+      "options": ["১৯৭৩", "১৯৭৪", "১৯৭৫", "১৯৭২"],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশের মোট আয়তন কত?",
+      "options": [
+        "১,৫৫,৫৭০ বর্গকিলোমিটার",
+        "১,৩৭,৫৭০ বর্গকিলোমিটার",
+        "১,৪৭,৫০০ বর্গকিলোমিটার",
+        "১,৪৭,৫৭০ বর্গকিলোমিটার"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "বাংলাদেশের দীর্ঘতম সমুদ্রসৈকত কোনটি?",
+      "options": [
+        "কুয়াকাটা সমুদ্রসৈকত",
+        "কক্সবাজার সমুদ্রসৈকত",
+        "পতেঙ্গা সমুদ্রসৈকত",
+        "টেকনাফ সমুদ্রসৈকত"
       ],
       "correct": 1
     },
     {
-      "question": "Choose the synonym of 'perfunctory'.",
-      "options": ["Thorough", "Cursory", "Zealous", "Meticulous"],
-      "correct": 1
-    },
-    {
-      "question": "Choose the antonym of 'laconic'.",
-      "options": ["Terse", "Taciturn", "Verbose", "Reserved"],
+      "question": "সুন্দরবনকে ইউনেস্কো বিশ্বঐতিহ্য স্থান হিসেবে ঘোষণা করে কত সালে?",
+      "options": ["১৯৮৫", "১৯৯০", "১৯৯৭", "২০০১"],
       "correct": 2
     },
     {
-      "question": "Richardson's 'Pamela' is told through letters. Which type of novel is it?",
-      "options": [
-        "Picaresque novel",
-        "Epistolary novel",
-        "Gothic novel",
-        "Bildungsroman"
-      ],
+      "question": "আয়তনে বাংলাদেশের বৃহত্তম জেলা কোনটি?",
+      "options": ["বান্দরবান", "রাঙ্গামাটি", "খাগড়াছড়ি", "চট্টগ্রাম"],
       "correct": 1
     },
     {
-      "question": "Identify the figure of speech in: 'Ask not what your country can do for you; ask what you can do for your country.'",
-      "options": ["Antithesis", "Anaphora", "Epistrophe", "Chiasmus"],
+      "question": "জনসংখ্যার দিক থেকে বাংলাদেশের বৃহত্তম জেলা কোনটি?",
+      "options": ["গাজীপুর", "চট্টগ্রাম", "ময়মনসিংহ", "ঢাকা"],
       "correct": 3
     },
     {
-      "question": "Choose the antonym of 'equivocal'.",
-      "options": ["Ambiguous", "Vague", "Unmistakable", "Dubious"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the appropriate preposition: The minister remained impervious ___ all criticism.",
-      "options": ["of", "to", "against", "from"],
+      "question": "বঙ্গবন্ধু সেতু কোন নদীর উপর অবস্থিত?",
+      "options": ["পদ্মা", "যমুনা", "ব্রহ্মপুত্র", "মেঘনা"],
       "correct": 1
     },
     {
-      "question": "Choose the correct form: It is imperative that every candidate ___ the form before the deadline.",
-      "options": ["submits", "will submit", "has submitted", "submit"],
+      "question": "পদ্মা বহুমুখী সেতু উদ্বোধন করা হয় কবে?",
+      "options": [
+        "১৬ ডিসেম্বর ২০২১",
+        "২৫ জুন ২০২২",
+        "২৬ মার্চ ২০২২",
+        "১ জুলাই ২০২২"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "কাপ্তাই জলবিদ্যুৎ কেন্দ্র কোন নদীতে অবস্থিত?",
+      "options": ["মাতামুহুরী", "সাঙ্গু", "ফেনী", "কর্ণফুলী"],
       "correct": 3
     },
     {
-      "question": "Congreve's 'The Way of the World' belongs to which era and genre?",
+      "question": "বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎ কেন্দ্র কোথায় নির্মিত হচ্ছে?",
       "options": [
-        "Restoration comedy of manners",
-        "Elizabethan romantic comedy",
-        "Victorian problem play",
-        "Jacobean revenge tragedy"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Choose the grammatically correct sentence.",
-      "options": [
-        "Between you and I, the plan is flawed.",
-        "Between you and me, the plan is flawed.",
-        "Between you and myself, the plan is flawed.",
-        "Between yourself and I, the plan is flawed."
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Choose the correct passive form of: 'Nobody has ever offered him such a chance.'",
-      "options": [
-        "Such a chance has never been offered him by nobody.",
-        "He has never been offered such a chance.",
-        "He has not never been offered such a chance.",
-        "Such a chance had never been offered to him."
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Choose the correct English translation of: “সে না আসা পর্যন্ত আমি অপেক্ষা করব।”",
-      "options": [
-        "I will wait until he will come.",
-        "I will wait until he comes.",
-        "I would wait until he came.",
-        "I will be waiting until he has been coming."
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Which rhyme scheme belongs to the Shakespearean (English) sonnet?",
-      "options": [
-        "ababcdcdefefgg",
-        "abbaabbacdecde",
-        "aabbccddeeffgg",
-        "abababcdcdcdee"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Which group of poets is famed for the 'conceit' that links strikingly dissimilar ideas, as in Donne and Marvell?",
-      "options": [
-        "The Cavalier poets",
-        "The Metaphysical poets",
-        "The Pre-Raphaelites",
-        "The Graveyard poets"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Choose the correct English translation of: “আমি তোমার জায়গায় থাকলে কাজটা করতাম না।”",
-      "options": [
-        "If I was in your place, I will not do it.",
-        "If I am in your place, I would not do it.",
-        "Were I in your place, I did not do it.",
-        "If I were in your place, I would not do it."
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Pope, Swift and Addison are chiefly associated with which age?",
-      "options": [
-        "The Augustan (Neoclassical) Age",
-        "The Age of Sensibility",
-        "The Restoration Age",
-        "The Romantic Age"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Choose the correct form: I wish I ___ the warning signs when they first appeared.",
-      "options": [
-        "had noticed",
-        "noticed",
-        "would have noticed",
-        "have noticed"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Milton's 'Lycidas' mourns a friend's death within a pastoral convention. It is best classified as:",
-      "options": [
-        "A pastoral elegy",
-        "A mock-heroic poem",
-        "A dramatic monologue",
-        "A Pindaric ode"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "In 'The sun having set, we returned home,' what is 'The sun having set'?",
-      "options": [
-        "A participial phrase modifying 'we'",
-        "A gerund phrase",
-        "An adverb clause",
-        "An absolute phrase"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Identify the figure of speech in: 'All hands on deck!'",
-      "options": ["Synecdoche", "Metonymy", "Hyperbole", "Personification"],
-      "correct": 0
-    },
-    {
-      "question": "Complete the sentence: Hardly had the lecturer begun speaking ___ the power failed.",
-      "options": ["than", "when", "then", "while"],
-      "correct": 1
-    },
-    {
-      "question": "Browning's 'My Last Duchess' is best described as which form?",
-      "options": [
-        "A soliloquy addressed to oneself",
-        "A ballad",
-        "A dramatic monologue",
-        "An epistle"
+        "মহেশখালী, কক্সবাজার",
+        "পটুয়াখালী",
+        "রূপপুর, পাবনা",
+        "কুয়াকাটা"
       ],
       "correct": 2
     },
     {
-      "question": "In 'Having been betrayed by his closest ally, the king trusted no one,' what is 'Having been betrayed by his closest ally'?",
-      "options": [
-        "A perfect passive participial phrase modifying 'king'",
-        "A gerund phrase as subject",
-        "An absolute phrase",
-        "An infinitive phrase of purpose"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Identify the figure of speech in: 'The sky wept as the soldier was laid to rest.'",
-      "options": ["Pathetic fallacy", "Simile", "Metonymy", "Zeugma"],
-      "correct": 0
-    },
-    {
-      "question": "What is the sentence type of 'Although the experiment failed, the scientist remained hopeful, and she began a new trial.'?",
-      "options": ["Complex", "Compound", "Compound-complex", "Simple"],
+      "question": "বাংলা ভাষা আন্দোলনের ঐতিহাসিক ২১ ফেব্রুয়ারি কত সালে?",
+      "options": ["১৯৬২", "১৯৫৬", "১৯৫২", "১৯৪৮"],
       "correct": 2
     },
     {
-      "question": "Compared with Montaigne's essays, Bacon's essays are chiefly:",
-      "options": [
-        "Personal, digressive and conversational",
-        "Narrative and descriptive",
-        "Satirical and polemical",
-        "Aphoristic, compact and impersonal"
-      ],
+      "question": "ইউনেস্কো ২১ ফেব্রুয়ারিকে ‘আন্তর্জাতিক মাতৃভাষা দিবস’ হিসেবে স্বীকৃতি দেয় কত সালে?",
+      "options": ["২০০১", "১৯৯৮", "২০০০", "১৯৯৯"],
       "correct": 3
     },
     {
-      "question": "What is the meaning of the phrase 'Achilles' heel'?",
+      "question": "শেখ মুজিবুর রহমান ঐতিহাসিক ছয় দফা দাবি উত্থাপন করেন কত সালে?",
+      "options": ["১৯৬৬", "১৯৬৯", "১৯৬২", "১৯৬৪"],
+      "correct": 0
+    },
+    {
+      "question": "শেখ মুজিবুর রহমানকে ‘বঙ্গবন্ধু’ উপাধি দেওয়া হয় কত তারিখে?",
       "options": [
-        "A hidden strength",
-        "A point of vulnerability",
-        "A fatal injury",
-        "A source of pride"
+        "২১ ফেব্রুয়ারি ১৯৫২",
+        "১১ জানুয়ারি ১৯৭২",
+        "২৩ ফেব্রুয়ারি ১৯৬৯",
+        "৭ মার্চ ১৯৭১"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "৭ মার্চ ১৯৭১ বঙ্গবন্ধুর ঐতিহাসিক ভাষণ কোথায় প্রদান করা হয়?",
+      "options": [
+        "পল্টন ময়দান, ঢাকা",
+        "ঢাকা বিশ্ববিদ্যালয় প্রাঙ্গণ",
+        "রেসকোর্স ময়দান, ঢাকা",
+        "পুরাতন ঢাকার সদরঘাট"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "মুজিবনগর সরকার শপথ গ্রহণ করে কোথায়?",
+      "options": [
+        "মেহেরপুরের আম্রকানন (বৈদ্যনাথতলা)",
+        "কুষ্টিয়ার ভেড়ামারা",
+        "চুয়াডাঙ্গার দর্শনা",
+        "যশোরের বেনাপোল"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "মুজিবনগর সরকারের প্রধানমন্ত্রী কে ছিলেন?",
+      "options": [
+        "খন্দকার মোশতাক আহমদ",
+        "তাজউদ্দীন আহমদ",
+        "এ এইচ এম কামারুজ্জামান",
+        "সৈয়দ নজরুল ইসলাম"
       ],
       "correct": 1
     },
     {
-      "question": "Choose the synonym of 'obsequious'.",
-      "options": ["Servile", "Defiant", "Courageous", "Reticent"],
+      "question": "মুজিবনগর সরকারের অস্থায়ী রাষ্ট্রপতি (উপ-রাষ্ট্রপতি ও ভারপ্রাপ্ত রাষ্ট্রপতি) কে ছিলেন?",
+      "options": [
+        "এম এ জি ওসমানী",
+        "মনসুর আলী",
+        "তাজউদ্দীন আহমদ",
+        "সৈয়দ নজরুল ইসলাম"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "মুক্তিযুদ্ধকালে বাংলাদেশকে মোট কয়টি সেক্টরে ভাগ করা হয়েছিল?",
+      "options": ["৯টি", "১১টি", "৭টি", "১৩টি"],
+      "correct": 1
+    },
+    {
+      "question": "১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানের পক্ষে আত্মসমর্পণ দলিলে স্বাক্ষর করেন কে?",
+      "options": [
+        "লেফটেন্যান্ট জেনারেল এ এ কে নিয়াজী",
+        "টিক্কা খান",
+        "জুলফিকার আলী ভুট্টো",
+        "ইয়াহিয়া খান"
+      ],
       "correct": 0
     },
     {
-      "question": "Choose the correct form: By the time the rescue team arrived, the climbers ___ in the snow for nearly nine hours.",
+      "question": "বাংলাদেশে বীরশ্রেষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধার সংখ্যা কত?",
+      "options": ["৭ জন", "৮ জন", "৫ জন", "৬ জন"],
+      "correct": 0
+    },
+    {
+      "question": "নৌবাহিনীর কোন সদস্য বীরশ্রেষ্ঠ খেতাব লাভ করেন?",
       "options": [
-        "had trapped",
-        "were trapped",
-        "had been trapped",
-        "have been trapped"
+        "মোস্তফা কামাল",
+        "হামিদুর রহমান",
+        "রুহুল আমিন",
+        "মতিউর রহমান"
       ],
       "correct": 2
     },
     {
-      "question": "Which sentence contains a dangling modifier?",
+      "question": "বাংলাদেশের প্রথম নারী প্রধানমন্ত্রী কে?",
       "options": [
-        "Walking down the lane, a snake startled me.",
-        "Walking down the lane, I was startled by a snake.",
-        "While I was walking down the lane, a snake startled me.",
-        "Having walked down the lane, I was startled by a snake."
+        "বেগম খালেদা জিয়া",
+        "বেগম রোকেয়া",
+        "শেখ হাসিনা",
+        "বেগম সুফিয়া কামাল"
       ],
       "correct": 0
     },
     {
-      "question": "Choose the correct indirect speech: He exclaimed, \"What a beautiful sight it is!\"",
+      "question": "জাতীয় সংসদ ভবনের স্থপতি কে?",
       "options": [
-        "He exclaimed that what a beautiful sight it was.",
-        "He exclaimed with joy that it was a very beautiful sight.",
-        "He exclaimed with joy that it is a beautiful sight.",
-        "He asked what a beautiful sight it was."
+        "মাজহারুল ইসলাম",
+        "লুই আই কান",
+        "সৈয়দ মাইনুল হোসেন",
+        "ফজলুর রহমান খান"
       ],
       "correct": 1
     },
     {
-      "question": "Identify the figure of speech in: 'The pen is mightier than the sword.'",
-      "options": ["Synecdoche", "Personification", "Metaphor", "Metonymy"],
+      "question": "জাতীয় স্মৃতিসৌধের স্থপতি কে?",
+      "options": [
+        "মাজহারুল ইসলাম",
+        "হামিদুর রহমান",
+        "লুই আই কান",
+        "সৈয়দ মাইনুল হোসেন"
+      ],
       "correct": 3
     },
     {
-      "question": "'Lyrical Ballads' (1798) is conventionally taken to mark the beginning of which period?",
+      "question": "কেন্দ্রীয় শহীদ মিনারের নকশাকার কে?",
       "options": [
-        "The Augustan Age",
-        "The Victorian Age",
-        "The Romantic Age",
-        "The Modernist Age"
+        "কামরুল হাসান",
+        "শিল্পাচার্য এস এম সুলতান",
+        "জয়নুল আবেদিন",
+        "হামিদুর রহমান"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
-      "question": "Identify the figure of speech in: 'She lost her keys and her temper.'",
-      "options": ["Pun", "Hendiadys", "Zeugma", "Anaphora"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct Bangla translation of: 'A little learning is a dangerous thing.'",
+      "question": "বাংলাদেশের জাতীয় কবি কে?",
       "options": [
-        "অল্প বিদ্যা ভয়ংকরী।",
-        "বিদ্যা অর্জনে কোনো ভয় নেই।",
-        "অধিক বিদ্যা ক্ষতিকর।",
-        "বিদ্যা ছাড়া জীবন ভয়ের।"
+        "কাজী নজরুল ইসলাম",
+        "রবীন্দ্রনাথ ঠাকুর",
+        "জসীমউদ্‌দীন",
+        "জীবনানন্দ দাশ"
       ],
       "correct": 0
     },
     {
-      "question": "Choose the correct form: If she ___ the scholarship last year, she would be studying in Tokyo now.",
-      "options": ["would have won", "won", "has won", "had won"],
-      "correct": 3
-    },
-    {
-      "question": "Identify the figure of speech in: 'She spent a sleepless night.'",
+      "question": "বাংলাদেশের প্রথম নোবেল পুরস্কার বিজয়ী কে?",
       "options": [
-        "Oxymoron",
-        "Hyperbole",
-        "Pathetic fallacy",
-        "Transferred epithet"
+        "ড. আব্দুস সালাম",
+        "ফজলে হাসান আবেদ",
+        "অমর্ত্য সেন",
+        "ড. মুহাম্মদ ইউনূস"
       ],
       "correct": 3
     },
     {
-      "question": "Choose the correct form: The captain, together with his teammates, ___ been honoured by the president.",
-      "options": ["have", "were", "are", "has"],
+      "question": "গ্রামীণ ব্যাংকের পরীক্ষামূলক কার্যক্রম শুরু হয় কোন গ্রামে?",
+      "options": ["চরমোনাই", "জোবরা", "দৌলতপুর", "ধামরাই"],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশের কোন হাওর রামসার সাইট হিসেবে স্বীকৃত?",
+      "options": [
+        "শনি হাওর",
+        "টাঙ্গুয়ার হাওর",
+        "কাওয়াদীঘি হাওর",
+        "হাইল হাওর"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশে বর্তমানে প্রশাসনিক বিভাগের সংখ্যা কয়টি?",
+      "options": ["৭টি", "৮টি", "৬টি", "৯টি"],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশে জেলার সংখ্যা কয়টি?",
+      "options": ["৬০টি", "৬৪টি", "৬২টি", "৬৮টি"],
+      "correct": 1
+    },
+    {
+      "question": "বাংলাদেশের সবচেয়ে দীর্ঘ স্থল সীমান্ত কোন দেশের সঙ্গে?",
+      "options": ["ভারত", "ভুটান", "নেপাল", "মিয়ানমার"],
+      "correct": 0
+    },
+    {
+      "question": "মিয়ানমারের সঙ্গে সমুদ্রসীমা বিরোধ নিষ্পত্তিতে ITLOS রায় দেয় কত সালে?",
+      "options": ["২০১৪", "২০০৯", "২০১৬", "২০১২"],
       "correct": 3
     },
     {
-      "question": "Which sentence maintains correct parallel structure?",
+      "question": "বাংলাদেশ ও ভারতের মধ্যে ছিটমহল বিনিময় কার্যকর হয় কত সালে?",
+      "options": ["২০১৩", "২০১১", "২০১৫", "২০১৭"],
+      "correct": 2
+    },
+    {
+      "question": "ঢাকাকে সুবাহ বাংলার রাজধানী ঘোষণা করেন কে (১৬১০ সালে)?",
       "options": [
-        "She enjoys hiking, to swim, and riding bicycles.",
-        "She enjoys hiking, swimming, and to ride bicycles.",
-        "She enjoys hiking, swimming, and riding bicycles.",
-        "She enjoys to hike, swimming, and bicycle riding."
+        "মুর্শিদকুলী খান",
+        "ইসলাম খান চিশতী",
+        "মীর জুমলা",
+        "শায়েস্তা খান"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "ঢাকার লালবাগ কেল্লার নির্মাণকাজ শুরু করেন কে?",
+      "options": [
+        "শাহ সুজা",
+        "ইসলাম খান",
+        "শাহজাদা মুহাম্মদ আজম",
+        "শায়েস্তা খান"
       ],
       "correct": 2
     },
     {
-      "question": "Pope's 'The Rape of the Lock' treats a trivial subject in the grand manner of classical epic. Which genre is it?",
-      "options": ["Pastoral elegy", "Epic", "Satirical ode", "Mock-epic"],
+      "question": "বিশ্বঐতিহ্য স্থান পাহাড়পুর বৌদ্ধ বিহার কোন জেলায় অবস্থিত?",
+      "options": ["নওগাঁ", "জয়পুরহাট", "বগুড়া", "রাজশাহী"],
+      "correct": 0
+    },
+    {
+      "question": "বাগেরহাটের ষাট গম্বুজ মসজিদের প্রতিষ্ঠাতা কে?",
+      "options": [
+        "খান জাহান আলী",
+        "গিয়াসউদ্দিন আযম শাহ",
+        "শাহজালাল",
+        "ইলিয়াস শাহ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "বঙ্গভঙ্গ রদ হয় কত সালে?",
+      "options": ["১৯১১", "১৯০৫", "১৯১৯", "১৯০৯"],
+      "correct": 0
+    },
+    {
+      "question": "সার্কের প্রথম শীর্ষ সম্মেলন কোথায় অনুষ্ঠিত হয়?",
+      "options": ["ইসলামাবাদ", "কাঠমান্ডু", "নয়াদিল্লি", "ঢাকা"],
       "correct": 3
     },
     {
-      "question": "What is the meaning of the idiom 'to cut the Gordian knot'?",
-      "options": [
-        "To make a problem more tangled",
-        "To end a long friendship abruptly",
-        "To avoid a difficulty altogether",
-        "To solve a complex problem by a bold, decisive stroke"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Choose the appropriate preposition: The two theories are fundamentally incompatible ___ each other.",
-      "options": ["to", "from", "with", "by"],
-      "correct": 2
-    },
-    {
-      "question": "Choose the correct English translation of: “যদি সে সময়মতো পৌঁছাত, তাহলে ট্রেনটা ধরতে পারত।”",
-      "options": [
-        "If he arrives on time, he could catch the train.",
-        "If he would have arrived on time, he could catch the train.",
-        "If he had arrived on time, he could have caught the train.",
-        "Had he arrive on time, he would catch the train."
-      ],
+      "question": "বাংলাদেশ কত সালে ক্রিকেটে টেস্ট মর্যাদা লাভ করে?",
+      "options": ["১৯৯৭", "১৯৯৯", "২০০০", "২০০৩"],
       "correct": 2
     }
   ]

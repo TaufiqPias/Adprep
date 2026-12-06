@@ -10,7 +10,58 @@ const CONFIG = {
   correctMark: 1,
   negativeMark: 0.25,
   autoAdvanceMs: 1200, // pause after answering before moving on
-  sets: ["A", "B", "C", "D"], // every set has the same questions in a different order
+  sets: [
+    "Rose",
+    "Tulip",
+    "Lily",
+    "Sunflower",
+    "Daffodil",
+    "Marigold",
+    "Lotus",
+    "Orchid",
+    "Hibiscus",
+    "Chrysanthemum",
+    "Peony",
+    "Jasmine",
+    "Lavender",
+    "Camellia",
+    "Zinnia",
+    "Petunia",
+    "Begonia",
+    "Daisy",
+    "Gardenia",
+    "Poppy",
+    "Carnation",
+    "Snapdragon",
+    "Dahlia",
+    "Hydrangea",
+    "Cherry Blossom",
+    "Calla Lily",
+    "Lilac",
+    "Iris",
+    "Ranunculus",
+    "Wisteria",
+    "Anemone",
+    "Bleeding Heart",
+    "Fuchsia",
+    "Sweet Pea",
+    "Bird of Paradise",
+    "Freesia",
+    "Cosmos",
+    "Tuberose",
+    "Gladiolus",
+    "Cornflower",
+    "Celosia",
+    "Bougainvillea",
+    "Aster",
+    "Bluebell",
+    "Crocus",
+    "Foxglove",
+    "Hyacinth",
+    "Pansy",
+    "Violet",
+    "Water Lily",
+  ], // 50 sets: same questions, each in its own order
   shareUrl: "https://taufiqpias.github.io/Adprep/index.html", // used by the "Copy Link" button
   homeUrl: "/Adprep/index.html",
   // Paste the Web App URL you get after deploying Code.gs
@@ -171,11 +222,12 @@ function bindEvents() {
 }
 
 /* ============================================================
-   Sets (A, B, C, D): same questions, different order
-   Orders are seeded by test title + set letter, so Set A is the
-   same for everyone. No two sets share an order, and (when the
-   number of questions allows) no question sits at the same
-   position in two different sets.
+   Sets (Rose, Tulip, Lily ... 50 flower-named sets): same questions,
+   different order. Orders are seeded by test title + set name, so
+   "Rose" is the same for everyone.
+   Every set has its own unique order. When there are at least as many
+   questions as sets (50 questions or more), the orders form a Latin
+   rectangle: no question sits at the same position in two sets.
    ============================================================ */
 function hashString(str) {
   let h = 2166136261;
@@ -207,31 +259,44 @@ function seededShuffle(n, rand) {
 
 function buildSetOrders(n, title) {
   const orders = {};
+  const names = CONFIG.sets;
   const taken = [];
   const sameOrder = (a, b) => a.every((q, i) => q === b[i]);
-  const clash = (a, b) => a.some((q, i) => q === b[i]);
+  const clashes = (a, b) => a.reduce((c, q, i) => c + (q === b[i] ? 1 : 0), 0);
+  const rand = seededRandom(hashString(`${title}|latin`));
 
-  CONFIG.sets.forEach((letter) => {
-    let chosen = null;
-    let fallback = null;
-    let last = null;
-    for (let attempt = 0; attempt < 3000; attempt++) {
-      const order = seededShuffle(
-        n,
-        seededRandom(hashString(`${title}|${letter}|${attempt}`)),
-      );
-      last = order;
+  // Part 1: Latin rectangle. Position p of set k holds
+  //   sigma[(pi[p] + shift[k]) % n]
+  // with random permutations sigma / pi, so two sets never share a
+  // question at the same position, yet no set looks like a rotation of another.
+  const latinCount = Math.min(names.length, n);
+  const sigma = seededShuffle(n, rand);
+  const pi = seededShuffle(n, rand);
+  const shift = seededShuffle(n, rand);
+  for (let k = 0; k < latinCount; k++) {
+    const order = Array.from({ length: n }, (_, p) => sigma[(pi[p] + shift[k]) % n]);
+    orders[names[k]] = order;
+    taken.push(order);
+  }
+
+  // Part 2: only if there are fewer questions than sets. Random unique
+  // orders, keeping the one that overlaps least with the sets before it.
+  for (let k = latinCount; k < names.length; k++) {
+    let best = null;
+    let bestScore = Infinity;
+    for (let attempt = 0; attempt < 300; attempt++) {
+      const order = seededShuffle(n, rand);
       if (taken.some((o) => sameOrder(o, order))) continue;
-      if (!fallback) fallback = order;
-      if (!taken.some((o) => clash(o, order))) {
-        chosen = order;
-        break;
+      const score = taken.reduce((s, o) => s + clashes(order, o), 0);
+      if (score < bestScore) {
+        best = order;
+        bestScore = score;
       }
     }
-    chosen = chosen || fallback || last;
-    orders[letter] = chosen;
-    taken.push(chosen);
-  });
+    best = best || seededShuffle(n, rand);
+    orders[names[k]] = best;
+    taken.push(best);
+  }
   return orders;
 }
 
@@ -336,21 +401,20 @@ function renderQuestion() {
         <button type="button" class="option" data-index="${index}">
           <span class="option-label">${String.fromCharCode(65 + index)}</span>
           <span class="option-text">${option}</span>
-          <span class="answer-feedback"></span>
         </button>`,
         )
         .join("")}
     </div>`;
 
-  // Already answered (e.g. coming back to it): show the locked result
-  if (userAnswers[current] !== null) showFeedback(userAnswers[current]);
+  // Already answered (e.g. coming back to it): show the locked choice
+  if (userAnswers[current] !== null) markSelected(userAnswers[current]);
 }
 
 function selectOption(index) {
   if (!examActive || userAnswers[current] !== null) return;
 
   userAnswers[current] = index;
-  showFeedback(index);
+  markSelected(index);
   updateChrome();
 
   const answeredIndex = current;
@@ -369,20 +433,12 @@ function selectOption(index) {
   }, CONFIG.autoAdvanceMs);
 }
 
-function showFeedback(selectedIndex) {
-  const correctIndex = questions[current].correct;
+// Lock the options and highlight the student's choice.
+// It does NOT say whether the answer is right: answers are in the PDF only.
+function markSelected(selectedIndex) {
   const options = document.querySelectorAll(".option");
   options.forEach((o) => o.classList.add("locked"));
-
-  options[correctIndex].classList.add("correct");
-  options[correctIndex].querySelector(".answer-feedback").innerHTML =
-    '<i class="fas fa-check"></i>';
-
-  if (selectedIndex !== correctIndex) {
-    options[selectedIndex].classList.add("incorrect");
-    options[selectedIndex].querySelector(".answer-feedback").innerHTML =
-      '<i class="fas fa-times"></i>';
-  }
+  options[selectedIndex].classList.add("selected");
 }
 
 // Next index (wrapping around) that satisfies the test, or -1
