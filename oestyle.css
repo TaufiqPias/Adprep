@@ -22,22 +22,23 @@
 }
 
 :root {
-  /* Forest & Sand palette: #1E3B2F  #7F8C6A  #C8B48A  #F5F0E6 */
-  --forest: #1e3b2f;
-  --sage: #7f8c6a;
-  --sand: #c8b48a;
-  --cream: #f5f0e6;
+  /* Teal & Peach palette: #0D3B3E  #3A9188  #F4A261  #F3F9F8
+     (variable names kept from the old scheme so nothing else breaks) */
+  --forest: #0d3b3e; /* deep teal */
+  --sage: #3a9188; /* mid teal */
+  --sand: #f4a261; /* peach */
+  --cream: #f3f9f8; /* light mint-white */
 
   --primary: var(--forest);
-  --primary-dark: #14281f; /* darker forest (derived) */
+  --primary-dark: #082a2c; /* darker deep teal (derived) */
   --deep: var(--forest);
-  --noir: #14281f;
+  --noir: #082a2c;
   --mint: var(--cream);
-  --line: #e0d8c6; /* darker cream (derived) */
+  --line: #d5e4e1; /* darker light (derived) */
   --ink: var(--forest);
-  --muted: #5d6a4f; /* darker sage, readable on white (derived) */
+  --muted: #2c6f68; /* darker mid teal, readable on white (derived) */
   --accent: var(--sand);
-  --accent-dark: #b39d6f; /* darker sand (derived) */
+  --accent-dark: #cf7424; /* darker peach (derived) */
   --success: #2f9e57;
   --danger: #d6303f;
   --warning: #f2a31b;
@@ -62,7 +63,7 @@ body {
     sans-serif;
   font-size: 15px;
   color: var(--ink);
-  background: linear-gradient(180deg, #14281f 0%, #1e3b2f 40%, #7f8c6a 100%)
+  background: linear-gradient(180deg, #082a2c 0%, #0d3b3e 40%, #3a9188 100%)
     fixed;
   min-height: 100vh;
   display: flex;
@@ -118,7 +119,7 @@ button:disabled {
   color: var(--ink);
 }
 .btn-prev:hover:not(:disabled) {
-  background: #ebe3d0;
+  background: #deeeeb;
 }
 
 .btn-next {
@@ -214,7 +215,7 @@ button:disabled {
   font-size: 15px;
 }
 .icon-btn:hover {
-  background: #ebe3d0;
+  background: #deeeeb;
 }
 
 /* ---------- Logo ---------- */
@@ -241,7 +242,7 @@ button:disabled {
   border-bottom: 2px solid var(--sand);
   border-radius: 9px;
   padding: 4px 12px;
-  box-shadow: 0 2px 6px rgba(20, 40, 31, 0.25);
+  box-shadow: 0 2px 6px rgba(8, 42, 44, 0.25);
 }
 
 .topbar-logo {
@@ -284,7 +285,7 @@ button:disabled {
 }
 
 .chip {
-  background: rgba(200, 180, 138, 0.22);
+  background: rgba(244, 162, 97, 0.22);
   padding: 4px 11px;
   border-radius: 999px;
   font-size: 13px;
@@ -297,7 +298,7 @@ button:disabled {
   gap: 12px;
   margin: 14px 20px 0;
   padding: 11px 14px;
-  background: linear-gradient(90deg, #f5f0e6 0%, #e8dcc0 100%);
+  background: linear-gradient(90deg, #f3f9f8 0%, #fde3cc 100%);
   border: 2px solid var(--sand);
   border-left-width: 6px;
   border-radius: 10px;
@@ -584,7 +585,7 @@ button:disabled {
 /* ---------- Question navigator ---------- */
 .navigator {
   padding: 12px 20px 14px;
-  background: #faf7f0;
+  background: #f8fcfb;
   border-top: 1px solid var(--line);
   border-radius: 0 0 14px 14px;
 }
